@@ -1,10 +1,7 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Nicolas Martins
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Nicolas Martins, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,74 +10,89 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Name:** Nicolas Martins
+- **Location:** Curitiba, Paraná, Brasil (aceita presencial/híbrido em Curitiba e remoto; não realoca)
+- **Languages:** Português (nativo), Inglês (intermediário - boa leitura técnica, conversação razoável)
+- **Status:** Empregado - Desenvolvedor Back-end Pleno na BikeFácil (desde mai/2026, híbrido), aberto a oportunidades melhores
+- **LinkedIn headline:** "Desenvolvedor Full Stack | PHP, Node.js e C# | Experiência com APIs, sistemas web e manutenção de legado"
+- **Contact:** nicolas.azul.job@gmail.com · +55 41 99718-5757 · linkedin.com/in/nicolashenrique · nichcm.github.io
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Pós-graduação em Software Architecture** (2025-2026) - FIAP
+  - Topics: arquitetura de software, engenharia de software
+- **Bacharelado em Engenharia de Computação** (2018-2022) - Universidade Positivo
+  - Topics: tecnologia e eletrônica
+- **Técnico em Mecânica Industrial** (2014-2016) - FIEP/SESI/SENAI/IEL
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Desenvolvedor Back-end Pleno** (mai/2026 - atual) - **BikeFácil** (Curitiba, híbrido)
+  - Desenvolvimento e arquitetura de soluções em .NET 8 e .NET 10
+  - Front-end em React com TypeScript
+  - Desenvolvimento assistido por IA com Claude Code no fluxo de trabalho
+- **Desenvolvedor Full Stack** (mar/2024 - mar/2026) - **Intelia** (Curitiba)
+  - PHP/Symfony em produção; interfaces Vue.js com Design System
+  - Testes unitários e automatizados; MySQL com foco em performance de queries
+  - Participação ativa em decisões de arquitetura, reconhecida pelo time de produto
+- **Desenvolvedor Full Stack** (jun/2022 - fev/2024) - **CodeByte** (Curitiba)
+  - Front-end em Angular e React; sustentação e evolução de APIs C#/.NET incluindo legados
+  - SQL Server e PostgreSQL: queries, procedures e ajustes de performance
+- **Desenvolvedor Full Stack** (fev/2022 - jun/2022) - **CEKSoftware** (Curitiba)
+  - Interfaces Angular, APIs REST em Node.js e .NET, PostgreSQL
+- **Cargos anteriores (2017-2021):** atendimento ao cliente e administrativo (QuiteJá, Guimarães e Advogados, BTCC, Art Papier) - evidência de comunicação e organização; manter breve em CVs
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** C#/.NET (8 e 10), PHP/Symfony, React com TypeScript, SQL (MySQL, SQL Server, PostgreSQL)
+- **Secondary:** Node.js, Vue.js, HTML5/CSS3; Angular (competente, mas NÃO usar como argumento de venda - ver deal-breakers)
+- **Domain:** arquitetura de software, Domain-Driven Design (DDD), microsserviços, sustentação e evolução de sistemas legados
+- **Software:** Claude Code (desenvolvimento assistido por IA), Git, ambientes ágeis
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- Cursos Alura: JavaScript (Browser e padrões de projeto), jQuery I e II, HTML5 e CSS3 I e II
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- Nenhuma
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- Nenhum registrado até o momento
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+<!-- Sintetizado do resumo do LinkedIn e das respostas do /setup - sem avaliação formal -->
+- **Colaborativo** - facilidade em ambientes colaborativos e ciclos ágeis, contribui com o time na resolução de problemas
+- **Melhoria contínua** - busca constante por performance, organização de código e qualidade das entregas
+- **Strengths:** iniciativa técnica (decisões de arquitetura reconhecidas pelo time de produto), adaptabilidade entre stacks (.NET, PHP, Node), adoção precoce de IA no desenvolvimento
+- **Growth areas:** inglês de conversação (intermediário); primeira experiência formal com título de arquiteto ainda por vir
+- **Thrives in:** ciclos ágeis com espaço para evoluir arquitetura e assumir responsabilidade; soluções com impacto real no negócio
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Arquitetar soluções e tomar decisões técnicas
+- IA aplicada ao desenvolvimento (fluxos agentic, Claude Code)
+- Performance, testes e qualidade de código
+- Ver a solução gerar impacto real no negócio
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Produto/tecnologia no Brasil (Curitiba híbrido ou remoto): scale-ups e empresas de produto
+- Remoto internacional (aceitável; priorizar culturas de trabalho assíncrono/escrito devido ao inglês intermediário)
 
 ### Deal-breakers
-<!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Presencial ou híbrido fora de Curitiba (não realoca)
+- Vagas 100% sustentação/manutenção, "só apagar incêndio", sem desenvolvimento novo
+- Angular ou Java como stack principal
+- Vagas exclusivamente front-end ou mobile
+- Piso salarial: R$ 8-10 mil/mês CLT (avaliar pacote completo caso a caso)
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
 - `cover_letters/` - LaTeX cover letters (custom cover.cls template)
-- `.claude/skills/` - AI skill definitions for the application workflow
-- `.agents/skills/` - Job search CLI tools
+- `.claude/commands/` - Slash-command workflows (`/setup`, `/apply`, `/rank`, `/interview`, `/outcome`, `/expand`, `/add-template`, `/add-portal`, `/reset`)
+- `.claude/skills/` - AI skill definitions (job-application-assistant, job-scraper, upskill)
+- `.agents/skills/` - Job portal search CLIs (Bun/TypeScript), one directory per portal
+- `templates/` - Custom LaTeX templates registered via `/add-template`
+- `documents/` - Career source materials read by `/setup` Path A and `/expand`; application archives written by `/outcome`
+- `tools/` - Python maintenance tools (lint, security guards, PDF verification, salary conversion, version checks)
+- `tests/` - Python unittest suite for the tools
+- `job_scraper/` - Scraper state (seen jobs, results); `upskill/` - `/upskill` reports
+- `job_search_tracker.csv` - Application tracking spreadsheet
 
 ## Workflow for New Job Applications
 1. User provides a job posting (URL or text)
@@ -133,3 +145,54 @@ ATS parsers read the PDF's embedded text layer, not the rendered page. Extract i
 - [ ] Email and phone appear as **literal text** in the extraction (icon-glyph noise like `MOBILE-ALT`/`Envelope` is harmless, but a contact detail carried only by an icon or hyperlink is invisible to ATS)
 - [ ] Reading order of the extracted text matches the visual order (single-column stock template is safe; multi-column custom templates are where this breaks)
 - [ ] Posting keywords covered or honestly absent - synonym-only matches tightened to the posting's exact term where truthfully applicable, keywords the profile genuinely supports added to experience bullets, genuine gaps left visible and **never stuffed**
+
+## Framework Development
+
+Everything below applies when working on the framework itself (skills, commands, CLIs, tools) rather than on job applications.
+
+### Architecture: the markdown specs ARE the implementation
+There is no orchestration code. Each workflow is a markdown file that Claude Code executes directly:
+- `.claude/commands/*.md` define the slash commands; `.claude/skills/*/SKILL.md` define the skills. Changing behavior means editing these files - never add a wrapper script or second implementation of a workflow (duplicate sources drift and get declined upstream).
+- The `job-application-assistant` skill splits into numbered files (`01-candidate-profile.md` … `07-interview-prep.md`): profile data, behavioral profile, writing style, the five-dimension job evaluation framework, CV/cover-letter template rules, and STAR interview examples. `/setup` populates them; `/apply`, `/rank`, and `/interview` consume them.
+- Data flows connect the commands: `/scrape` writes to `job_scraper/` (dedup state) and `job_search_tracker.csv`; `/rank` and `/apply` read those; `/outcome` archives submitted materials into `documents/applications/<company>_<role>/`, which `/setup` Path A later parses to calibrate the fit framework.
+
+### Template vs. fork duality
+This repo is a **universal template** (upstream: MadsLorentzen/ai-job-search) that users fork and personalize. This has hard consequences:
+- Tracked template files (`CLAUDE.md`, `cv/main_example.tex`, `cover_letters/cover_example.tex`, `01-candidate-profile.md`, `04-job-evaluation.md`) must keep their `[PLACEHOLDER]` tokens - CI's placeholder-integrity job fails upstream if personal data is committed.
+- Framework files under `.claude/skills/job-application-assistant/` carry a `framework_version:` frontmatter key. Any content change to them (outside the version line) requires bumping that version, enforced by `tools/check_framework_version.py`. `tools/check_upstream_updates.py` is the fork-side counterpart that diffs local versions against upstream.
+- Upstream stays market- and person-agnostic: country-specific portal skills, personal data, and alternative-harness ports live in forks, not PRs (see CONTRIBUTING.md).
+
+### Portal CLI contract
+Each `.agents/skills/<portal>-search/` skill wraps a Bun/TypeScript CLI in `cli/` (`src/`, `tests/`, `package.json`, `tsconfig.json`). All portals honor the same contract, with `linkedin-search` as the reference implementation:
+- `search` and `detail` commands; `--format json|table|plain`
+- Errors as JSON on stderr with exit code 1; backoff on 429/5xx
+- Zero runtime dependencies by default (devDependencies only for types)
+- ToS-restricted sources carry a personal-use-only warning; CI never makes live portal requests (typecheck + fixture/mock tests only) - do not "fix" that. `/add-portal` scaffolds new portals to this contract.
+
+### Commands
+```bash
+# What CI runs (run these before committing framework changes):
+python tools/lint_skills.py                      # skill/command/settings lint (needs: pip install pyyaml)
+python tools/security_guards.py                  # permission allowlist, gitignore, manifest guards
+python tools/check_framework_version.py          # version-bump guard for framework files
+python -m unittest discover -s tests -t . -v     # Python tool tests
+
+# Single Python test:
+python -m unittest tests.test_lint_skills -v
+python -m unittest tests.test_salary_lookup.ClassName.test_method -v
+
+# Per portal CLI (from .agents/skills/<tool>/cli/):
+bun install
+bun run typecheck
+bun test                                         # fixture/mock tests, network-free
+
+# LaTeX smoke compile (engines are not interchangeable):
+cd cv && lualatex -interaction=nonstopmode -halt-on-error main_example.tex
+cd cover_letters && xelatex -interaction=nonstopmode -halt-on-error cover_example.tex
+
+# PDF structure assertions (what CI checks on the stock templates):
+python tools/verify_pdf.py cv/main_example.pdf --pages 2 --min-chars 100
+python tools/verify_pdf.py cover_letters/cover_example.pdf --pages 1 --min-chars 100
+```
+
+LaTeX changes must keep both templates compiling at their exact page counts (CV: 2 pages via lualatex; cover letter: 1 page via xelatex). CLI tests go in `.agents/skills/<name>/cli/tests/`; Python tool tests in `tests/`.
