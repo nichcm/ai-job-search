@@ -4,8 +4,6 @@ framework_version: 1.0.0
 
 # CV Templates and Tailoring Guide
 
-<!-- SETUP: Profile statements and section ordering are personalized by running /setup -->
-
 ## Template: LaTeX moderncv (Banking Style)
 
 All CVs use the moderncv LaTeX package with the "banking" style and "blue" color scheme.
@@ -43,18 +41,18 @@ Expected output: `Output written on main_<company>.pdf (2 pages, ...)`. Any page
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Leonardo Tyskowski - CV},
     pdfpagemode=FullScreen,
 }
 \usepackage[scale=0.77]{geometry}
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\name{Leonardo}{Tyskowski}
+\address{Curitiba, Paraná, Brasil}{}{}
+\phone[mobile]{[PHONE_NUMBER]}
+\email{leotyszko@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/leonardotyskowski-95797226b}{LinkedIn}}
 
 \begin{document}
 \makecvtitle
@@ -107,14 +105,11 @@ This is the most important section to customize. It appears right after `\makecv
 
 Write 5-7 lines that function as an "elevator pitch": a concise, compelling introduction explaining why you're qualified for *this specific role*. Focus on what the employer gains from hiring you.
 
-**Create 2-3 profile statement templates for your main role types:**
+**For docência (Biologia/Ciências) roles:**
+> Professor de Ciências/Biologia com experiência em ensino fundamental, com foco em tornar o conteúdo acessível por meio de atividades práticas e experimentos. Desenvolveu habilidades sólidas em planejamento de aulas alinhado à BNCC e em gestão de sala de aula, com resultados concretos de aumento de engajamento e participação dos alunos. Licenciando em Ciências Biológicas pela PUCPR (conclusão prevista para 2026), combina base científica com formação em comunicação.
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
-
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For educação ambiental roles:**
+> Profissional com experiência em educação ambiental e divulgação científica, incluindo condução de trilhas e visitas guiadas em instituição museológica, além de vivência prática em laboratório (análise de solos). Combina formação em Ciências Biológicas com background em comunicação, trazendo facilidade para traduzir conteúdo técnico para públicos diversos.
 
 ### Core Competencies / Skills Section (Best Practice)
 Reorder and emphasize based on the role. Use bold category labels.
@@ -125,29 +120,28 @@ List **5-7 key competencies** in bullet format, tailored to the specific job. Fo
 - Always include your highest degrees
 - For senior roles, keep education brief (dates and titles only)
 - Include thesis topics when relevant to the target role
+- Leonardo's licentiate is in progress (expected completion Feb 2026) - state this honestly, never as already completed
 
 ### Professional Experience
 - Rewrite bullet points to emphasize aspects most relevant to the target role
 - Use 4-6 bullets for most recent role, 3-4 for previous, 2-3 for older
-- **Emphasize measurable results** where possible: "Reduced processing time by X%", "Model adopted by the team"
+- **Emphasize measurable results** where possible: the documented increase in student engagement/participation is Leonardo's strongest quantifiable claim
 
 ### Handling Employment Gaps (Best Practice)
 If there is a gap in your employment history:
 - The gap should be explained matter-of-factly if needed
-- Describe how professional development continued during the gap
+- Describe how professional development continued during the gap (e.g. completing the licentiate)
 - Frame as deliberate skill-building and career repositioning
 
 ### Publications
-- Include Google Scholar link if applicable
-- Select 3-4 most relevant publications (not always all of them)
-- For non-academic roles, keep brief
+- None on file - omit this section entirely for Leonardo's CVs unless this changes
 
 ### Honors and Awards
-- Keep format brief, one line each
+- None on file - omit this section entirely unless this changes
 
 ### References
-- List 2-4 references with name, title, company, and contact
-- End with: "More references are available upon request."
+- List 2-4 references with name, title, company, and contact if available; otherwise use "Available upon request"
+- End with: "Referências disponíveis mediante solicitação."
 - **Do not attach reference letters** - employers typically contact references directly
 
 ## Compile-and-Inspect Loop (MANDATORY)
@@ -193,7 +187,7 @@ What to check in the extraction:
 - **Contact details as literal text.** The stock template's fontawesome contact icons extract as glyph names (`MOBILE-ALT`, `Envelope`) - harmless noise, because the actual address and number are printed beside them. The failure mode is a contact detail carried *only* by an icon or a hyperlink (like the `LinkedIn` link text, whose URL is not in the text layer): invisible to an ATS. The email address must always appear as printed text.
 - **No garbled output.** `(cid:NNN)` markers or `�` characters mean a font is embedded without a Unicode mapping - an ATS sees the same garbage. This shows up with unusual fonts in custom templates, not with the stock moderncv setup under lualatex.
 - **Reading order.** The stock banking style is single-column, so extraction order matches visual order. Custom templates (via `/add-template`) with sidebars or multi-column layouts can interleave unrelated lines; if extraction order is scrambled, the user is trading ATS compatibility for looks and should be told.
-- **Keyword coverage.** Match the posting's required/preferred terms against the extracted text, in the posting's language. Prefer the posting's exact term over a synonym when it is truthfully applicable - ATS matching is often literal. Never add a keyword the profile does not support.
+- **Keyword coverage.** Match the posting's required/preferred terms against the extracted text, in the posting's language (Portuguese). Prefer the posting's exact term over a synonym when it is truthfully applicable - ATS matching is often literal. Never add a keyword the profile does not support.
 
 ## Page Budget - Hard 2-Page Limit
 
@@ -207,9 +201,9 @@ The CV **must** fit on exactly 2 pages when compiled. Use these content limits a
 | Previous role | 2-3 bullets |
 | Older roles | 2 bullets (1 line each) |
 | Education | 2-3 entries |
-| Publications | 2-3 entries |
-| Awards | 3 entries, single line each |
-| References | "Available upon request." (single line) |
+| Publications | omit (none on file) |
+| Awards | omit (none on file) |
+| References | "Disponíveis mediante solicitação." (single line) |
 
 **If in doubt, cut rather than squeeze.** Reducing `\vspace` or geometry scale to force-fit content makes the CV look cramped.
 
@@ -228,15 +222,14 @@ Cut the lowest-total-score line first, regardless of which section it sits in.
 ### Practical order of cuts (easiest → last resort)
 
 1. **Redundancy.** If an achievement appears in both Core Competencies AND a role bullet, the Core Competencies version is usually the cleaner cut (the experience bullet is more concrete evidence).
-2. **Profile-statement fluff.** A sentence that just restates what Publications or Skills will show. ("Peer-reviewed publications on X..." is already a Publications entry — profile can claim it once and stop.)
+2. **Profile-statement fluff.** A sentence that just restates what Skills will show.
 3. **Low-relevance experience bullets.** A bullet about work that does not touch posting keywords, wherever it sits. This cuts across sections before touching the structural list.
-4. **Low-relevance supporting content.** An older-role bullet that does not speak to the target role. A certification that does not touch the posting's stack. A language entry that can be condensed to one line.
-5. **Low-relevance publications.** Keep 1-2 publications that best match the posting. Cut the rest before touching experience bullets.
-6. **Last-resort structural cuts.** Oldest education entry, tightening an older role to 2 bullets, collapsing Certifications into a single line. These only happen if the relevance-weighted cuts above have already been exhausted.
+4. **Low-relevance supporting content.** An older-role bullet that does not speak to the target role.
+5. **Last-resort structural cuts.** Tightening an older role to 2 bullets, condensing the education section. These only happen if the relevance-weighted cuts above have already been exhausted.
 
 ### Pitfalls to avoid
 
-- Do not mechanically cut from the bottom of a static section list without checking relevance. "Cut the oldest role first" is wrong if that role is literally about the skill the posting asks for.
+- Do not mechanically cut from the bottom of a static section list without checking relevance. "Cut the oldest role first" is wrong if that role is literally about the skill the posting asks for (e.g. the museum educação ambiental role for an educação ambiental posting).
 - Do not cut the one concrete example the cover letter leans on. Relevance is measured against the cover letter you wrote, not just the job posting — interviewers will have read both.
 - Do not cut to fit if the fit is borderline (2.02 pages). Prefer `\enlargethispage{2-3\baselineskip}` on a late section for near-misses; reserve content cuts for genuine overflow (content on page 3 that is more than a single trailing section).
 
@@ -244,19 +237,16 @@ Cut the lowest-total-score line first, regardless of which section it sits in.
 
 The section order varies by role type:
 
-**For technical / data science / ML roles:**
+**For docência (Biologia/Ciências) roles:**
 1. Profile statement / elevator pitch
 2. Core competencies / Skills
 3. Professional Experience (reverse chronological)
 4. Education (reverse chronological)
-5. Languages
-6. Publications & Awards
-7. References
+5. References
 
-**For domain-specific / specialist roles:**
+**For educação ambiental / museum roles:**
 1. Profile statement / elevator pitch
 2. Core competencies / Skills
-3. Education (reverse chronological) - credentials are a key qualifier
-4. Professional Experience (reverse chronological)
-5. Publications & Awards
-6. References
+3. Professional Experience (reverse chronological) - lead with the museum experience if it's the target
+4. Education (reverse chronological)
+5. References

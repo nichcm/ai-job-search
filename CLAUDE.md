@@ -1,7 +1,7 @@
-# Job Application Assistant for Nicolas Martins
+# Job Application Assistant for Leonardo Tyskowski
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for Nicolas Martins, helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Leonardo Tyskowski, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -11,44 +11,42 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 ## Candidate Profile
 
 ### Identity
-- **Name:** Nicolas Martins
-- **Location:** Curitiba, Paraná, Brasil (aceita presencial/híbrido em Curitiba e remoto; não realoca)
-- **Languages:** Português (nativo), Inglês (intermediário - boa leitura técnica, conversação razoável)
-- **Status:** Empregado - Desenvolvedor Back-end Pleno na BikeFácil (desde mai/2026, híbrido), aberto a oportunidades melhores
-- **LinkedIn headline:** "Desenvolvedor Full Stack | PHP, Node.js e C# | Experiência com APIs, sistemas web e manutenção de legado"
-- **Contact:** nicolas.azul.job@gmail.com · +55 41 99718-5757 · linkedin.com/in/nicolashenrique · nichcm.github.io
+- **Name:** Leonardo Tyskowski
+- **Location:** Curitiba, Paraná, Brasil (aceita presencial/híbrido em Curitiba e região metropolitana; não realoca)
+- **Languages:** Português (nativo), Inglês (básico - "Limited Working": leitura razoável, conversação limitada)
+- **Status:** Licenciando em Ciências Biológicas (PUCPR, conclusão fev/2026); em transição de carreira e aberto a novas oportunidades em docência e educação ambiental. Última atuação como professor até out/2025.
+- **LinkedIn headline:** "Professor de Ciências Biológicas"
+- **Contact:** leotyszko@gmail.com · linkedin.com/in/leonardotyskowski-95797226b · telefone (a informar)
 
 ### Education
-- **Pós-graduação em Software Architecture** (2025-2026) - FIAP
-  - Topics: arquitetura de software, engenharia de software
-- **Bacharelado em Engenharia de Computação** (2018-2022) - Universidade Positivo
-  - Topics: tecnologia e eletrônica
-- **Técnico em Mecânica Industrial** (2014-2016) - FIEP/SESI/SENAI/IEL
+- **Licenciatura em Ciências Biológicas** (fev/2020 - fev/2026) - Pontifícia Universidade Católica do Paraná (PUCPR)
+  - Formação para docência em Biologia; planejamento alinhado à BNCC, práticas laboratoriais e educação científica
+- **Bacharelado em Publicidade** (jan/2015 - dez/2019) - Grupo Educacional Opet
+  - Comunicação, produção de conteúdo e estratégia de comunicação
 
 ### Professional Experience
-- **Desenvolvedor Back-end Pleno** (mai/2026 - atual) - **BikeFácil** (Curitiba, híbrido)
-  - Desenvolvimento e arquitetura de soluções em .NET 8 e .NET 10
-  - Front-end em React com TypeScript
-  - Desenvolvimento assistido por IA com Claude Code no fluxo de trabalho
-- **Desenvolvedor Full Stack** (mar/2024 - mar/2026) - **Intelia** (Curitiba)
-  - PHP/Symfony em produção; interfaces Vue.js com Design System
-  - Testes unitários e automatizados; MySQL com foco em performance de queries
-  - Participação ativa em decisões de arquitetura, reconhecida pelo time de produto
-- **Desenvolvedor Full Stack** (jun/2022 - fev/2024) - **CodeByte** (Curitiba)
-  - Front-end em Angular e React; sustentação e evolução de APIs C#/.NET incluindo legados
-  - SQL Server e PostgreSQL: queries, procedures e ajustes de performance
-- **Desenvolvedor Full Stack** (fev/2022 - jun/2022) - **CEKSoftware** (Curitiba)
-  - Interfaces Angular, APIs REST em Node.js e .NET, PostgreSQL
-- **Cargos anteriores (2017-2021):** atendimento ao cliente e administrativo (QuiteJá, Guimarães e Advogados, BTCC, Art Papier) - evidência de comunicação e organização; manter breve em CVs
+- **Professor do Ensino Fundamental** (ago/2023 - out/2025) - **Escola Estadual Gelvira Corrêa Pacheco** (Curitiba)
+  - Elaboração de aulas e atividades pedagógicas; condução de aulas sob supervisão
+  - Planejamento de aulas alinhadas à BNCC; elaboração e aplicação de materiais didáticos e conteúdo simplificado
+  - Desenvolvimento de atividades laboratoriais e experimentos práticos
+  - Correção de atividades e avaliação de necessidades dos alunos; participação em reuniões acadêmicas
+  - Resultados: aumento da aderência, participação e engajamento dos alunos na disciplina
+- **Estagiário de Análise de Solos** (jul/2024 - out/2024) - **PUCPR** (Curitiba)
+  - Recebimento, numeração e classificação de amostras; execução de experimentos
+  - Documentação de resultados; organização e verificação de materiais para procedimentos de análise de solo
+- **Estagiário de Educação Ambiental** (jan/2023 - jun/2023) - **Museu de História Natural Capão da Imbuia** (Curitiba)
+  - Condução de roteiros de visita ao museu e trilha; atendimento e agendamento de visitantes
+  - Manutenção e curadoria de acervo (peças taxidermizadas); troca de peças e materiais em vidro; manutenção de equipamentos
 
-### Technical Skills
-- **Primary:** C#/.NET (8 e 10), PHP/Symfony, React com TypeScript, SQL (MySQL, SQL Server, PostgreSQL)
-- **Secondary:** Node.js, Vue.js, HTML5/CSS3; Angular (competente, mas NÃO usar como argumento de venda - ver deal-breakers)
-- **Domain:** arquitetura de software, Domain-Driven Design (DDD), microsserviços, sustentação e evolução de sistemas legados
-- **Software:** Claude Code (desenvolvimento assistido por IA), Git, ambientes ágeis
+### Technical / Domain Skills
+- **Docência:** gestão de sala de aula, planejamento de aulas (BNCC), elaboração de materiais didáticos, atividades práticas e experimentos, avaliação de aprendizagem
+- **Educação ambiental:** condução de trilhas e visitas guiadas, monitoria, sensibilização de público, curadoria de acervo natural
+- **Laboratório / campo:** análise de solos, coleta e classificação de amostras, execução e documentação de experimentos
+- **Comunicação:** produção de conteúdo e comunicação (formação em Publicidade), comunicação intercultural
+- **Soft skills:** liderança, planejamento estratégico
 
 ### Certifications
-- Cursos Alura: JavaScript (Browser e padrões de projeto), jQuery I e II, HTML5 e CSS3 I e II
+- Nenhuma registrada até o momento
 
 ### Publications
 - Nenhuma
@@ -57,29 +55,29 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - Nenhum registrado até o momento
 
 ### Behavioral Profile
-<!-- Sintetizado do resumo do LinkedIn e das respostas do /setup - sem avaliação formal -->
-- **Colaborativo** - facilidade em ambientes colaborativos e ciclos ágeis, contribui com o time na resolução de problemas
-- **Melhoria contínua** - busca constante por performance, organização de código e qualidade das entregas
-- **Strengths:** iniciativa técnica (decisões de arquitetura reconhecidas pelo time de produto), adaptabilidade entre stacks (.NET, PHP, Node), adoção precoce de IA no desenvolvimento
-- **Growth areas:** inglês de conversação (intermediário); primeira experiência formal com título de arquiteto ainda por vir
-- **Thrives in:** ciclos ágeis com espaço para evoluir arquitetura e assumir responsabilidade; soluções com impacto real no negócio
+- **Prático e mão na massa** - traz a Biologia para experimentos e atividades práticas que tornam o conteúdo acessível e envolvente
+- **Orientado a engajamento** - mede necessidades dos alunos e ajusta a abordagem, com resultado em maior participação
+- **Comunicativo** - forte base de comunicação (Publicidade) e comunicação intercultural
+- **Strengths:** liderança em sala de aula, planejamento estratégico de aulas, criação de materiais didáticos, versatilidade entre docência, laboratório e educação ambiental
+- **Growth areas:** inglês de conversação (básico); ainda finalizando a licenciatura (conclusão fev/2026); experiência formal concentrada em docência de ensino fundamental
+- **Thrives in:** ambientes de educação com espaço para práticas e experimentos, contato direto com alunos/público e impacto na aprendizagem
+- *[Inferred from LinkedIn About - review before relying on this]*
 
 ### What Excites You
-- Arquitetar soluções e tomar decisões técnicas
-- IA aplicada ao desenvolvimento (fluxos agentic, Claude Code)
-- Performance, testes e qualidade de código
-- Ver a solução gerar impacto real no negócio
+- Tornar a Biologia acessível e envolvente por meio de práticas e experimentos
+- Aumentar o engajamento e a participação dos alunos
+- Educação ambiental: trilhas, visitas, sensibilização de público
+- Ver o conhecimento gerar impacto real na aprendizagem
 
 ### Target Sectors
-- Produto/tecnologia no Brasil (Curitiba híbrido ou remoto): scale-ups e empresas de produto
-- Remoto internacional (aceitável; priorizar culturas de trabalho assíncrono/escrito devido ao inglês intermediário)
+- **Docência em Biologia/Ciências** - escolas de ensino fundamental e médio (rede pública e privada) em Curitiba e região
+- **Educação ambiental** - museus, parques, ONGs, institutos e centros de educação ambiental em Curitiba e região
 
 ### Deal-breakers
-- Presencial ou híbrido fora de Curitiba (não realoca)
-- Vagas 100% sustentação/manutenção, "só apagar incêndio", sem desenvolvimento novo
-- Angular ou Java como stack principal
-- Vagas exclusivamente front-end ou mobile
-- Piso salarial: R$ 8-10 mil/mês CLT (avaliar pacote completo caso a caso)
+- Presencial ou híbrido fora de Curitiba e região metropolitana (não realoca)
+- Vagas que exijam mudança de cidade
+- Vagas puramente administrativas, sem contato com ensino, alunos ou educação *[inferred - confirmar]*
+- Piso salarial: não definido (avaliar pacote completo caso a caso)
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
@@ -101,8 +99,6 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 4. **Verify both documents** (see Verification Checklist below)
 5. Prepare interview talking points based on the role requirements and your strengths
 
-**Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Claude Code** by name.
-
 ## Verification Checklist
 After creating or updating a CV or cover letter, re-read the generated file and verify **all** of the following before presenting to the user. Report the results as a pass/fail checklist.
 
@@ -110,7 +106,7 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 - [ ] All claims match actual profile (CLAUDE.md / candidate profile) - no fabricated skills, experience, or achievements
 - [ ] Job titles, dates, company names, and locations are correct
 - [ ] Contact details are correct
-- [ ] All company-specific claims (partnerships, products, technology, expansions) have been independently verified via WebFetch/WebSearch - do not trust reviewer agent research without verification
+- [ ] All employer-specific claims (programs, projects, values, partnerships) have been independently verified via WebFetch/WebSearch - do not trust reviewer agent research without verification
 
 ### Targeting
 - [ ] Profile statement / opening paragraph is tailored to the specific role (not generic)
@@ -127,8 +123,7 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 ### Quality
 - [ ] No LaTeX syntax errors (balanced braces, correct commands)
 - [ ] No spelling or grammar errors
-- [ ] Agentic coding / AI tooling references mention **Claude Code** by name
-- [ ] Cover letter is addressed to the correct person (or "Dear Hiring Manager" if unknown)
+- [ ] Cover letter is addressed to the correct person (or "Prezada equipe de seleção" if unknown)
 - [ ] Cover letter fits approximately one page
 
 ### Compiled PDF verification (MANDATORY - never skip)

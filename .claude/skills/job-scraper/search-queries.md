@@ -1,7 +1,5 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
-
 ## Installed portal CLIs (primary for `/scrape`)
 
 `/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. Shipped country-agnostic CLIs include `linkedin-search` and `freehire-search`; Danish demos and any skill you add with `/add-portal` are included the same way. You do **not** need a matching `site:` line below for those CLIs to run.
@@ -10,66 +8,68 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by `linkedin-search` CLI
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary (Brazilian job boards - scaffold one with `/add-portal`):
+- **Catho / InfoJobs / Vagas.com** - largest general job boards in Brazil
+- **linkedin.com/jobs** - LinkedIn job listings (filter: Brasil / Curitiba); also covered by `linkedin-search` CLI
+- **Educabras / Trabalha Brasil (educação)** - niche boards for education/teaching roles
+- **Sites institucionais de museus, ONGs e institutos ambientais** - for educação ambiental roles (Google search, career pages)
 
 Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+- Direct Google searches with `site:` filters for known target companies (secretarias de educação, redes de ensino, museus, institutos ambientais)
 
 ## Query Categories
 
-Queries are grouped by priority. Each query should be combined with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Queries are grouped by priority. Each query should be combined with your location terms (Curitiba, Paraná) where the site supports it.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Docência em Biologia/Ciências
 
-These match your strongest and most desired career direction.
-
-```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_COUNTRY]
-```
-
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
-
-These match your domain expertise.
+These match Leonardo's strongest and most desired career direction.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:catho.com.br "professor de biologia" Curitiba
+site:catho.com.br "professor de ciências" Curitiba
+site:linkedin.com/jobs "professor de biologia" Curitiba
+site:linkedin.com/jobs "professor de ciências" Paraná
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 2: Educação Ambiental
 
-Adjacent roles you could pivot into.
-
-```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
-```
-
-### Priority 4: Broader Technical / Consulting
-
-Wider net for general technical roles.
+These match Leonardo's domain expertise in educação ambiental / museus.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:catho.com.br "educador ambiental" Curitiba OR Paraná
+site:vagas.com.br "educação ambiental" Curitiba
+site:linkedin.com/jobs "educador ambiental" Curitiba Brasil
+site:linkedin.com/jobs "monitor ambiental" OR "educação ambiental" Curitiba
+```
+
+### Priority 3: Papéis Adjacentes
+
+Adjacent roles Leonardo could pivot into.
+
+```
+site:catho.com.br "professor" "ensino fundamental" Curitiba
+site:vagas.com.br "monitor de laboratório" OR "auxiliar de laboratório" Curitiba
+```
+
+### Priority 4: Rede mais ampla
+
+Wider net across education and science communication.
+
+```
+site:catho.com.br "divulgação científica" Curitiba
+site:linkedin.com/jobs "professor" ciências OR biologia Curitiba
+site:vagas.com.br "coordenador pedagógico" Curitiba
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+When evaluating results, verify the job location is within reasonable commute distance from home base in Curitiba. Define acceptable areas:
+- Curitiba and surrounding areas
+- São José dos Pinhais
+- Colombo
+- Pinhais (borderline - depends on transit)
+- Cities outside the Curitiba metropolitan region (too far - relocation deal-breaker)
 
 ## Date Filter
 

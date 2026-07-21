@@ -4,8 +4,6 @@ framework_version: 1.0.0
 
 # Job Evaluation Framework
 
-<!-- SETUP: Skill match areas and career goals are personalized by running /setup -->
-
 ## Scoring Dimensions
 
 Evaluate each job posting against these five dimensions:
@@ -20,9 +18,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Planejamento de aulas de Biologia/Ciências (BNCC), atividades práticas e experimentos laboratoriais, elaboração de materiais didáticos, condução de trilhas/visitas guiadas em educação ambiental
+**Moderate match areas:** Comunicação e produção de conteúdo (formação em Publicidade), análise de solos/laboratório, atendimento e organização de acervo
+**Weak match areas:** Inglês avançado/fluente, gestão de equipes/coordenação pedagógica, ensino médio ou superior (experiência concentrada no fundamental), pesquisa acadêmica formal
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -34,9 +32,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Docência em Ciências/Biologia no ensino fundamental; educação ambiental em museus/instituições
+**Moderate:** Estágio em laboratório/análise de solos (ciência aplicada); comunicação (Publicidade)
+**Entry-level:** Coordenação pedagógica, ensino médio, cargos de liderança educacional, pesquisa científica formal
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -48,11 +46,11 @@ Does the role and company culture match the behavioral profile?
 | 40-59 | Some friction areas |
 | 0-39 | Significant culture mismatch |
 
-**Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
+**Red flags to research:** Ambientes puramente administrativos sem contato com alunos/público; escolas ou instituições sem espaço para atividades práticas/experimentais; exigência de inglês fluente sem necessidade real para a função. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
+- Curitiba e região metropolitana, presencial ou híbrido: PASS
+- Remoto (avaliar caso a caso, pouco comum para docência): FLAG
 - Requires relocation: FAIL (deal-breaker)
 - Frequent international travel: FLAG (discuss with user)
 
@@ -67,19 +65,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Consolidar-se como professor de Biologia/Ciências, ganhando mais responsabilidade em sala de aula
+- Atuar em educação ambiental (museus, parques, ONGs, institutos), aproximando ciência do público
+- Transformar experiência prática em excelência profissional, com trocas constantes de vivências e aprendizado
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize: aulas práticas e experimentos, contato direto com alunos ou visitantes, criação de materiais didáticos, ver o engajamento do público aumentar
+- Tasks that drain: burocracia administrativa isolada, tarefas sem contato com ensino/público, funções puramente teóricas sem espaço para prática
+- Non-task factors: supervisão/mentoria disponível (ainda em início de carreira), cultura de melhoria contínua, autonomia crescente
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Ainda concluindo a licenciatura (fev/2026); prioriza estabilidade e crescimento profissional consistente
+- **Flexibility**: Não realoca; precisa de vaga em Curitiba/região, presencial ou híbrida
+- **Professional development**: Prioriza ganhar mais responsabilidade em docência e/ou aprofundar atuação em educação ambiental
 
 ### 6. Salary Benchmark (Optional)
 
@@ -102,6 +100,8 @@ Present findings as:
 Interpret results relative to the baseline defined in the data file's metadata. For index-based data, higher typically means above-market compensation.
 
 If the salary tool is not configured, skip this section.
+
+Note: Leonardo has not defined a salary floor. Evaluate compensation case by case as part of the overall package (benefits, schedule, growth path).
 
 ## Output Format
 
@@ -165,13 +165,13 @@ Before writing the application, consider whether the candidate should call the c
 - There's a named contact person who invites questions
 
 ### Good Questions to Ask
-- "What are the primary challenges in this role?"
-- "How is time typically divided across the listed responsibilities?"
-- "Which competencies are most critical for success in this position?"
-- "What does success look like in the first 6-12 months?"
+- "Quais são os principais desafios desta posição?"
+- "Como o tempo é dividido entre as responsabilidades listadas?"
+- "Quais competências são mais críticas para o sucesso nesta função?"
+- "Como é o suporte/mentoria oferecido no início?"
 
 ### Rules for the Call
 - Prepare a 30-second "elevator pitch" about your background in case they ask
 - The call's purpose is **gathering information**, not delivering a pitch
 - Take notes - use what you learn to tailor the application
-- Reference the conversation naturally in the cover letter ("After speaking with [name], I was especially drawn to...")
+- Reference the conversation naturally in the cover letter ("Após conversar com [nome], fiquei especialmente interessado em...")

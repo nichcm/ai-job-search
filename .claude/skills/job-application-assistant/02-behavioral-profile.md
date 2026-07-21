@@ -4,51 +4,53 @@ framework_version: 1.0.0
 
 # Behavioral Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
+<!-- Synthesized from LinkedIn About section - no formal assessment (PI/DISC/etc.) on file. Labeled inferences should be reviewed and confirmed by Leonardo. -->
 
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+Leonardo's behavioral pattern, as inferred from his LinkedIn About section, is that of a **practical, hands-on educator** who favors concrete experimentation over abstract lecturing, and who tracks student engagement to iterate on his teaching approach. *[Inferred from LinkedIn About - review before relying on this]*
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| Practical orientation | High | Prefers hands-on activities and experiments over purely theoretical delivery |
+| Adaptability | Medium-High | Simplifies complex content and adjusts to student needs |
+| Communication | High | Background in Publicidade (Advertising) suggests strong content/communication instincts |
+| Structure | Medium | Plans lessons within a formal curriculum (BNCC), balancing structure with room for practice |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **Hands-on teaching:** Builds labs and experiments that make Biology "more accessible and engaging" (his own framing)
+- **Engagement-driven:** Explicitly measures and responds to student engagement, with a track record of increasing participation
+- **Cross-domain communicator:** Combines a science background with a communications degree, useful for translating technical content to lay audiences (students, museum visitors)
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Environments where you can design and run practical activities, not just deliver theory
+- Roles with direct contact with an audience (students or the public), where engagement is visible and measurable
+- Settings that value continuous exchange of experience and feedback ("constante troca de vivências e insights" - his own words)
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- **Conversational English:** Currently basic/limited. Frame as actively developing alongside your teaching career, not a current requirement for the target roles (Brazilian K-12 / museum education).
+- **Early-career stage:** Still completing the Biology licentiate (through Feb 2026) and has 2 years of formal classroom experience. Frame as a highly motivated early-career professional who has already delivered measurable engagement results, rather than someone lacking experience.
 
 ## Mapping to Job Posting Language
 
 When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+- "aulas práticas", "experimentos", "atividades laboratoriais"
+- "engajamento de alunos", "participação"
+- "educação ambiental", "divulgação científica", "visitas guiadas"
+- "BNCC", "planejamento pedagógico"
 
 When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+- Heavy English-language requirement (fluent/advanced)
+- Purely administrative role with no teaching or public-facing component
+- Fully remote-only teaching roles with no practical/lab component
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- Works well "sob supervisão" (under supervision) per his own CV language - suggests comfort with a structured mentorship or oversight model, at least early in the teaching career
+- Values feedback loops and iterative improvement over rigid top-down direction
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** Lead with the concrete engagement results (increased participation/engagement) rather than generic claims about "loving to teach"
+- **CV:** Emphasize the practical/lab activities and the measurable outcome (increased student adherence and engagement)
+- **Interviews:** Use the lab/experiment design work and the museum trail-guiding experience as concrete STAR examples
+- **Don't overstate:** Do not claim advanced English or extensive teaching tenure (currently ~2 years, one school); do not claim the licentiate is complete before Feb 2026

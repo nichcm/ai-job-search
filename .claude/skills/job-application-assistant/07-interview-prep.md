@@ -4,82 +4,100 @@ framework_version: 1.0.0
 
 # Interview Preparation Guide
 
-<!-- SETUP: STAR examples are personalized by running /setup based on your actual experience -->
-
 ## STAR Format
 
 Structure answers as: **Situation** (context), **Task** (your responsibility), **Action** (what you did), **Result** (outcome).
 
 Keep answers to 1-2 minutes. Be specific. End with what you learned or would do differently.
 
-## Ready-Made STAR Examples
+## STAR Candidates (Complete Manually)
 
-<!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
+<!-- Extracted from LinkedIn/CV. Leonardo should fill in the specific situation/task/action/result details before relying on these in an interview. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### Aumento de engajamento em sala de aula
+**Source:** CV/LinkedIn - Escola Estadual Gelvira Corrêa Pacheco
+**What happened:** Como professor do ensino fundamental, Leonardo é apontado como responsável pelo aumento da aderência e do engajamento dos alunos na disciplina, por meio de avaliação de necessidades e ajuste da abordagem.
+**Why it matters:** Perguntas sobre gestão de sala de aula, motivação de alunos, adaptação de conteúdo, resolução de problemas em contexto educacional.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### Criação de atividades práticas e experimentos em Biologia
+**Source:** LinkedIn About / CV - Escola Estadual Gelvira Corrêa Pacheco
+**What happened:** Desenvolveu atividades laboratoriais e experimentos para tornar o conteúdo de Biologia mais acessível e envolvente.
+**Why it matters:** Perguntas sobre criatividade pedagógica, didática, tornar conteúdo complexo acessível, iniciativa.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### Condução de trilhas e visitas guiadas no Museu Capão da Imbuia
+**Source:** CV/LinkedIn - Museu de História Natural Capão da Imbuia
+**What happened:** Responsável pelo roteiro de visitas ao museu e trilha, atendimento e agendamento de visitantes, além de manutenção do acervo.
+**Why it matters:** Perguntas sobre comunicação com público, educação não-formal, atendimento ao público, organização.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Execução e documentação de experimentos - Análise de Solos (PUCPR)
+**Source:** CV/LinkedIn - Estágio em Análise de Solos
+**What happened:** Recebeu, numerou e classificou amostras, executou experimentos e documentou resultados no estágio de análise de solos.
+**Why it matters:** Perguntas sobre rigor científico, atenção a detalhes, trabalho em laboratório, método científico.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
 ## Common Tough Questions
 
-### "Why did you leave [previous company]?"
-> [PREPARE YOUR ANSWER - be honest, forward-looking, no negativity about former employer]
+### "Por que você está buscando uma nova oportunidade?"
+> [PREPARE SUA RESPOSTA - seja honesto, olhe para frente, sem negatividade sobre a escola anterior. Considerar: conclusão da licenciatura, busca por crescimento ou por uma frente diferente (educação ambiental).]
 
-### "You don't have [specific skill/experience]."
-> [PREPARE YOUR ANSWER - acknowledge the gap, bridge to adjacent experience, show willingness to learn]
+### "Você ainda não concluiu a licenciatura."
+> [PREPARE SUA RESPOSTA - reconheça que a conclusão está prevista para fevereiro de 2026, destaque a experiência prática já em campo (2 anos de sala de aula) e o compromisso com a formação.]
 
-### "Where do you see yourself in 5 years?"
-> [PREPARE YOUR ANSWER - show ambition aligned with the role's growth path]
+### "Seu inglês é básico, isso será um problema?"
+> [PREPARE SUA RESPOSTA - reconheça o nível atual, mostre que está em desenvolvimento, e contextualize que a função-alvo (docência/educação ambiental no Brasil) não depende de inglês avançado.]
 
-### "What's your biggest weakness?"
-> [PREPARE YOUR ANSWER - genuine weakness with concrete mitigation strategy]
+### "Onde você se vê daqui a 5 anos?"
+> [PREPARE SUA RESPOSTA - mostrar ambição alinhada à docência consolidada e/ou aprofundamento em educação ambiental.]
 
-### "Why this company specifically?"
+### "Qual seu maior ponto de desenvolvimento?"
+> [PREPARE SUA RESPOSTA - fraqueza genuína com estratégia concreta de mitigação.]
+
+### "Por que esta escola/instituição especificamente?"
 > Customize per company. Must reference: specific projects, company values, market position, or team structure. Never give a generic answer.
 
 ## Questions You Should Ask Interviewers
 
 ### About the Role
-- "What does a typical week look like in this role?"
-- "What would success look like in the first 6 months?"
-- "What's the biggest challenge the team is facing right now?"
+- "Como é uma semana típica nesta função?"
+- "Como seria o sucesso nos primeiros 6 meses?"
+- "Qual o maior desafio que a equipe/escola enfrenta atualmente?"
 
 ### About the Team
-- "How big is the team, and how do you divide work?"
-- "What does the development/project lifecycle look like, from idea to production?"
-- "How do you onboard new team members?"
+- "Como é composta a equipe pedagógica e como o trabalho é dividido?"
+- "Como funciona o processo de planejamento de aulas/atividades, da ideia à execução?"
+- "Como é o processo de integração de novos professores/educadores?"
 
-### About Tech & Growth
-- "What's your current tech stack for [relevant area]?"
-- "Is there room to grow into more architectural or strategic decisions?"
-- "How does the team stay current with new tools and methods?"
+### About Growth
+- "Há espaço para assumir mais responsabilidades pedagógicas ao longo do tempo?"
+- "Como a equipe se mantém atualizada em relação a novas metodologias e práticas?"
 
 ### About Culture (use these to prevent disappointment)
-- "How would you describe the team culture?"
-- "What does professional development look like here?"
-- "Is there flexibility for remote/hybrid work?"
-- "What's the balance between development/new projects and maintenance work?"
-- "How would you describe the leadership style in this team?"
-- "What do people who thrive here have in common?"
+- "Como você descreveria a cultura da equipe/escola?"
+- "Como é o desenvolvimento profissional oferecido aqui?"
+- "Há flexibilidade de horário ou modelo híbrido?"
+- "Qual o equilíbrio entre atividades práticas e conteúdo teórico na função?"
+- "Como você descreveria o estilo de liderança da coordenação/direção?"
 
 ## Phone/Video Interview Tips
 - Have STAR examples written out (use this file)
@@ -87,7 +105,7 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 - Smile when speaking (it changes your tone)
 - Ask for clarification if a question is vague
 - It's OK to take 5 seconds to think before answering
-- End with: "Is there anything else you'd like to know about my background?"
+- End with: "Há mais alguma coisa que gostaria de saber sobre minha experiência?"
 
 ## After the Application (Best Practice)
 
@@ -105,7 +123,7 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 ## Roleplay Guidelines
 When the user asks for interview practice:
 1. Ask which role/company to simulate
-2. Start with easy warm-up questions ("Tell me about yourself")
+2. Start with easy warm-up questions ("Fale sobre você")
 3. Progress to role-specific technical questions
 4. Include 1-2 behavioral questions using the competencies from the job posting
 5. End with a tough question or curveball

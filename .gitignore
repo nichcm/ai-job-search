@@ -10,7 +10,6 @@ __pycache__/
 venv/
 
 # Compiled documents
-*.pdf
 *.aux
 *.log
 *.out
