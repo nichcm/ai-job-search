@@ -1,5 +1,5 @@
 ---
-framework_version: 1.0.0
+framework_version: 1.0.1
 ---
 
 # Behavioral Profile
@@ -8,47 +8,54 @@ framework_version: 1.0.0
 <!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
 
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+Nicolas Martins's behavioral assessment identifies them as a **Builder-Architect** pattern: hands-on, technically deep, and motivated by transforming messy systems into well-structured solutions. They combine strong execution with a growing interest in design decisions and stakeholder collaboration.
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| Technical ownership | High | Takes responsibility for code quality, architecture, and long-term maintainability. |
+| Collaborative problem-solving | High | Enjoys refining tasks with stakeholders and contributing to team decisions. |
+| Continuous improvement | High | Constantly seeks to learn, adopt better patterns, and raise delivery quality. |
+| Autonomy | Moderate-High | Works well independently but values alignment with the team and business goals. |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **Systems thinking:** Naturally looks at how components, teams, and business needs connect, from legacy refactoring to IoT integrations.
+- **Pragmatic delivery:** Balances architectural ideals with shipping value, as seen in DDD/Vertical Slice refactors and CI/CD improvements.
+- **Adaptability across stacks:** Comfortable moving between .NET, PHP/Symfony, Node.js, React, Angular, and Vue.js.
+- **Customer-facing discipline:** Earlier administrative and support roles built strong communication and professionalism under pressure.
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- In teams that value clean code, architecture discussions, and incremental modernization.
+- With clear business context so technical decisions map to real outcomes.
+- With autonomy to own a service or module end-to-end, supported by code review and mentorship.
+- In environments that encourage learning, experimentation, and AI-assisted development.
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- **Specialization vs. breadth:** Has worked across many stacks; positioning as a back-end specialist with full-stack fluency helps clarify value.
+- **Stakeholder influence:** Growing strength in translating business needs into design; frame as "technical bridge between product and engineering."
 
 ## Mapping to Job Posting Language
 
 When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+- Refactoring / modernization / legacy transformation
+- Domain-Driven Design (DDD) / clean architecture
+- Full-stack with back-end focus
+- Azure / cloud integrations / IoT
+- CI/CD / DevOps mindset
+- Agile / collaborative team
 
-When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+When a posting mentions these, flag as **potential friction** (not deal-breakers):
+- Extremely narrow specialization with no architecture input
+- Heavy front-end-only roles without back-end exposure
+- Environments that discourage tooling/automation or code quality investment
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- **Works best with:** Managers who trust engineers with technical decisions, provide business context, and give actionable feedback.
+- **Doesn't work with:** Micromanagement, opaque priorities, or teams that prioritize speed over maintainability long-term.
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** Highlight one concrete refactor or integration (e.g., Azure IoT Central, DDD monolith migration) and connect it to the posting's technical challenges.
+- **CV:** Emphasize back-end architecture, DDD, cloud integrations, and cross-stack delivery. Keep recent roles detailed and older non-tech roles concise.
+- **Interviews:** Use STAR examples around the BikeFácil refactor, Intelia product collaboration, or CodeByte legacy API work.
+- **Don't overstate:** Don't claim deep expertise in areas only touched lightly (e.g., advanced DevOps infrastructure, data engineering, or formal team leadership).

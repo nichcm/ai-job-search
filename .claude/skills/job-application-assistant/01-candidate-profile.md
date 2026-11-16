@@ -1,5 +1,5 @@
 ---
-framework_version: 1.0.0
+framework_version: 1.0.1
 ---
 
 # Candidate Profile
@@ -8,57 +8,123 @@ framework_version: 1.0.0
 <!-- After running /setup, all sections will be filled with your actual information -->
 
 ## Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_ADDRESS]
-- **Phone:** [YOUR_PHONE]
-- **Email:** [YOUR_EMAIL]
-- **LinkedIn:** [YOUR_LINKEDIN_URL]
-- **GitHub:** [YOUR_GITHUB_URL]
-- **Languages:** [YOUR_LANGUAGES with proficiency levels]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **Constraints:** [YOUR_COMMUTE_OR_LOCATION_CONSTRAINTS]
+- **Name:** Nicolas Martins
+- **Location:** Curitiba, Paraná, Brasil
+- **Phone:** +55 41 99718-5757
+- **Email:** nicolas.azul.job@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/nicolashenrique
+- **GitHub:** https://github.com/nichcm
+- **Portfolio:** https://nichcm.github.io/
+- **Languages:** Portuguese (native), English (professional working proficiency)
+- **Status:** Employed (Desenvolvedor Back-end Pleno at BikeFácil)
+- **Constraints:** Based in Curitiba, Paraná, Brazil; open to remote, hybrid, or local opportunities
 
 ## Education
 
 | Degree | Period | Institution | Key Topics |
 |--------|--------|-------------|------------|
-| [DEGREE] | [YEARS] | [INSTITUTION] | [TOPICS] |
+| MBA in Software Architecture | Jun 2025 - May 2026 | FIAP | Software architecture, system design, engineering leadership |
+| Bachelor's in Computer Engineering | 2018 - 2022 | Universidade Positivo | Technology, electronics, software engineering |
+| Industrial Mechanics Technician | 2014 - 2016 | FIEP - SESI - SENAI - IEL | Industrial mechanics, technical operations |
 
 ## Professional Experience
 
-### [JOB_TITLE] - [COMPANY] ([START] - [END])
-[LOCATION]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_1]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_2]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_3]
+### Desenvolvedor Back-end Pleno - BikeFácil (Apr 2026 - Present)
+Curitiba, Paraná, Brasil
+- Architected and refactored a legacy/MVP API into a modular monolith using Vertical Slice Architecture and Domain-Driven Design (DDD).
+- Led technical planning and task refinement with stakeholders, translating business needs into design decisions.
+- Built backend integrations with Azure IoT Central: device callbacks, remote commands, shared-secret security, retry/timeout policies, and audit logging.
+- Leveraged AI (Claude Code) with agents and skills to accelerate team deliveries and improve code quality.
+- Delivered messaging services and evolved CI/CD pipelines.
 
-<!-- Add more roles as needed -->
+### Desenvolvedor Full Stack - Intelia (Mar 2024 - Mar 2026)
+Curitiba, Paraná, Brasil
+- Developed and maintained web applications using PHP with Symfony, from new feature conception to production system evolution.
+- Maintained and improved Vue.js interfaces focused on usability and visual consistency through the company's Design System.
+- Implemented unit and automated tests to stabilize deliveries in agile cycles.
+- Actively participated in architecture decisions and usability improvements, recognized by the product team.
+- Worked with MySQL with attention to query performance.
+
+### Desenvolvedor Full Stack - CodeByte (Jun 2022 - Feb 2024)
+Curitiba, Paraná, Brasil
+- Built front-end applications using Angular and React.
+- Sustained and evolved C#/.NET APIs, including legacy systems.
+- Implemented technical improvements and code organization initiatives.
+- Worked with SQL Server and PostgreSQL (queries, procedures, and performance tuning).
+- Contributed to system architecture design and maintenance.
+
+### Desenvolvedor Full Stack - CEKSoftware (Feb 2022 - Jun 2022)
+Curitiba, Paraná, Brasil
+- Developed Angular front-end interfaces.
+- Maintained REST APIs using Node.js and .NET.
+- Worked with PostgreSQL databases.
+
+### Auxiliar Administrativo - QuiteJá (Jul 2019 - Jul 2021)
+Curitiba, Paraná, Brasil
+- Responded to customer inquiries using digital tools and registered information in the company database.
+- Provided friendly, professional customer support and timely feedback.
+- Controlled internal equipment and access to maintain a secure work environment.
+
+### Monitor - Guimaraes E Advogados Associados (Dec 2018 - Jun 2019)
+Curitiba, Paraná, Brasil
+- Monitored team calls and prepared strategic documents for collection activities.
+- Created customer service manuals.
+
+### Agente de Atendimento ao Cliente - BTCC Conexão Cliente (Dec 2017 - Jun 2018)
+Curitiba e Região, Brasil
+- Handled inbound phone sales and negotiations for cable TV, internet, landline, and mobile plans.
+
+### Recepcionista - Art Papier (Feb 2017 - May 2017)
+Pinhais, Paraná, Brasil
+- Managed in-person and phone reception using PABX, checked systems, and controlled deliveries.
 
 ## Independent Projects
 <!-- Projects outside of employment: freelance, open source, personal -->
-- **[PROJECT_NAME]**: [DESCRIPTION]
+- **Portfolio:** https://nichcm.github.io/ — Personal website showcasing projects and technical background.
 
 ## Technical Skills
 
-### Programming & ML
-- **[LANGUAGE]** ([PROFICIENCY]): [FRAMEWORKS_AND_LIBRARIES]
-- [OTHER_SKILLS]
+### Programming & Frameworks
+- **C# / .NET** (advanced): ASP.NET Core, Web API, legacy .NET maintenance
+- **PHP** (advanced): Symfony, web application development
+- **JavaScript / TypeScript** (advanced): React, Angular, Vue.js, jQuery, Node.js
+- **HTML5 / CSS3** (intermediate): responsive layouts, design systems
+- **Python** (foundational): general scripting and tooling
 
-### Domain Expertise
-- [DOMAIN_1]
-- [DOMAIN_2]
+### Architecture & Practices
+- Domain-Driven Design (DDD)
+- Vertical Slice Architecture
+- Microservices
+- REST API design
+- Agile / Scrum
+- Unit and automated testing
+- CI/CD pipelines
 
-### Software & Tools
-- [TOOL_LIST]
+### Cloud & Platforms
+- Microsoft Azure (Azure IoT Central, backend integrations)
+- Git, GitHub
+
+### Databases
+- SQL Server
+- PostgreSQL
+- MySQL
+
+### Tools & AI
+- Claude Code and AI-assisted development workflows
+- Message brokers and event-driven patterns
+
+## Certifications
+- JavaScript: Conhecendo o Browser e padrões de projeto (Alura)
+- jQuery: Domine a biblioteca mais popular do mercado - Partes 1 e 2 (Alura)
+- HTML5 e CSS3 - Partes 1 e 2 (Alura)
 
 ## Publications
 <!-- List peer-reviewed publications, if any -->
-1. [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL]. [DOI_LINK]
+None.
 
 ## Awards
-- [AWARD] - [EVENT] ([YEAR])
+<!-- List notable awards, if any -->
+None listed.
 
 ## References
-- [NAME], [TITLE], [COMPANY] ([EMAIL], [PHONE])
-
-More references available upon request.
+- Available upon request.

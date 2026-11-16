@@ -1,12 +1,9 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Cover Letter - [Company], [Role]
 %
-% Example cover letter with placeholder content. This is the structural
-% reference for /apply (see 06-cover-letter-templates.md) and the CI smoke
-% test for cover.cls: it must always compile with xelatex to exactly 1 page.
-% It demonstrates the correct itemize pattern: the list sits OUTSIDE
-% \lettercontent{} (whose trailing \\ errors on \end{itemize}) and is
-% wrapped in Raleway-Medium so the bullet font matches the body.
+% Example cover letter pre-filled with Nicolas Martins's contact details.
+% Replace [Company] and [Role] before sending, and tailor the body to the
+% specific posting. Compile with xelatex to exactly 1 page.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \documentclass[]{cover}
@@ -23,7 +20,13 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     TITLE NAME
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\namesection{}{\Huge{[YOUR NAME]}}{  \href{mailto:your.email@example.com}{your.email@example.com} | [+XX XXXXXXXXXX] |  \urlstyle{same}\href{https://www.linkedin.com/in/yourprofile}{LinkedIn}
+\namesection{}{
+\Huge{Nicolas Martins}
+}{
+  \href{mailto:nicolas.azul.job@gmail.com}{nicolas.azul.job@gmail.com} |
+  +55 41 99718-5757 |
+  \urlstyle{same}\href{https://www.linkedin.com/in/nicolashenrique}{LinkedIn} |
+  \urlstyle{same}\href{https://nichcm.github.io/}{Portfolio}
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -31,31 +34,31 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \currentdate{\today}
-\lettercontent{Dear [Hiring Manager / Team],}
+\lettercontent{Prezado(a) [Hiring Manager / Team],}
 
-\lettercontent{[Opening paragraph: name the role and where you found it, state your strongest connection to it in one sentence, and preview why you are a fit. Keep it to 2--3 sentences.]}
+\lettercontent{Estou escrevendo para candidatar-me à vaga de [Role] na [Company]. Como Desenvolvedor Back-end Pleno com trajetória full stack, tenho atuado na refatoração de APIs legadas para arquiteturas modulares com DDD e Vertical Slice Architecture, além de integrações com Azure IoT Central e evolução de CI/CD. Acredito que essa experiência se alinha diretamente aos desafios técnicos da posição.}
 
-\lettercontent{[Body paragraph: your most relevant experience, framed toward the tasks in the posting. Follow with 3--5 concrete bullets:]}
+\lettercontent{Na BikeFácil, lidero a transformação de um MVP legado em um monólito modular, traduzindo demandas de negócio em decisões de design e integrando dispositivos IoT à nuvem. Anteriormente, na Intelia e na CodeByte, desenvolvi e mantive aplicações em PHP/Symfony, Vue.js, Angular, React e C\#/.NET, sempre com foco em qualidade, testes e performance de banco de dados. Destaco três contribuições relevantes para esta vaga:}
 
 {\raggedright\fontspec[Path = OpenFonts/fonts/raleway/]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont
 \begin{itemize}
-    \item \textbf{[Achievement 1]:} [concrete result with a number where possible]
-    \item \textbf{[Achievement 2]:} [skill or project mapped to a posting requirement]
-    \item \textbf{[Achievement 3]:} [evidence for a nice-to-have requirement]
+    \item \textbf{Modernização de sistemas:} refatorei API legada/MVP para arquitetura monolítica modular com DDD, melhorando organização e manutenibilidade do código.
+    \item \textbf{Integrações cloud e IoT:} implementei endpoints para Azure IoT Central, incluindo callbacks, comandos remotos, segurança por segredo compartilhado e auditoria.
+    \item \textbf{Entrega colaborativa:} atuo em refinamentos técnicos com stakeholders e uso IA (Claude Code) para elevar a qualidade e velocidade das entregas do time.
 \end{itemize}\par}
 \vspace{6pt}
 
 \lettercontent{[Connection paragraph: why this company specifically. Reference a verified specific: a product, a stated priority, a team. Never generic.]}
 
-\lettercontent{[Personal fit paragraph: behavioral strengths and what you bring to the team, 2--3 sentences.]}
+\lettercontent{Sou movido por ambientes colaborativos e ciclos ágeis, onde posso contribuir com resolução de problemas e evolução contínua dos sistemas. Estou em constante desenvolvimento técnico e busco uma oportunidade onde eu possa assumir mais responsabilidades e gerar impacto real para o negócio.}
 
-\lettercontent{I look forward to hearing from you.}
+\lettercontent{Fico no aguardo de um retorno para conversarmos sobre como posso contribuir com a [Company].}
 
 \begin{flushright}
 % Note: no trailing \\ inside \closing{} - cover.cls appends its own \\, and a
 % doubled break triggers "There's no line here to end."
-\closing{Kind regards,}
+\closing{Atenciosamente,}
 
-\signature{[YOUR NAME]}
+\signature{Nicolas Martins}
 \end{flushright}
 \end{document}

@@ -1,20 +1,13 @@
-%% Example CV - [YOUR_NAME]
-%% Comprehensive overview of all competencies, experience, and achievements.
-%% Use as a master reference when tailoring role-specific CVs.
-%%
-%% SETUP: Run /setup to populate this with your actual information.
+%% Nicolas Martins - CV
+%% One-page master reference for back-end / software architecture roles.
 %% Compile with: lualatex main_example.tex
-%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
 \moderncvcolor{blue}
 
-% Force both first and last name AND section headings to render in moderncv
-% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
-% looks inconsistent with the rest of the blue accent scheme.
-\renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
-\renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\firstnamestyle}[1]{{\fontsize{32}{34}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\lastnamestyle}[1]{{\fontsize{32}{34}\bfseries\upshape\color{color1}#1}}
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
 
 \usepackage[utf8]{inputenc}
@@ -24,87 +17,99 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Nicolas Martins - CV},
     pdfpagemode=FullScreen,
 }
-\usepackage[scale=0.80]{geometry}
+\usepackage[scale=0.82,top=1.2cm,bottom=1.2cm]{geometry}
 \usepackage{import}
+\usepackage{multicol}
 
 % personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Nicolas}{Martins}
+\address{Curitiba, Paran\'{a}, Brazil}{}{}
+\phone[mobile]{+55 41 99718-5757}
+\email{nicolas.azul.job@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/nicolashenrique}{LinkedIn} | \href{https://github.com/nichcm}{GitHub} | \href{https://nichcm.github.io/}{Portfolio}}
 
 \begin{document}
 
 \makecvtitle
 
-% ============================================================
-%     PROFILE STATEMENT
-% ============================================================
-
-\vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\vspace{-10pt}
 
 % ============================================================
-%     CORE COMPETENCIES
+%     PROFESSIONAL SUMMARY
 % ============================================================
 
-\section{Core Competencies}
+\small{Back-end Developer with 4+ years of experience delivering web applications across .NET, PHP/Symfony, and Node.js. Track record of refactoring legacy/MVP systems into modular architectures using DDD and Vertical Slice Architecture. Experienced in Azure IoT Central integrations, event-driven messaging, CI/CD evolution, and AI-assisted development with Claude Code.}
+
+% ============================================================
+%     TECHNICAL SKILLS
+% ============================================================
+
+\section{Technical Skills}
 \vspace{1pt}
+\begin{multicols}{2}
+\small
 \begin{itemize}
-
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
-
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
-
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
-
+\item \textbf{Back-end}: C\#/.NET, ASP.NET Core, PHP/Symfony, Node.js, REST APIs
+\item \textbf{Architecture}: DDD, Vertical Slice Architecture, microservices, clean architecture
+\item \textbf{Front-end}: React, Angular, Vue.js, TypeScript, HTML5/CSS3
+\item \textbf{Databases}: SQL Server, PostgreSQL, MySQL, query optimization
+\item \textbf{Cloud/DevOps}: Azure IoT Central, CI/CD, Git, GitHub
+\item \textbf{AI/Tooling}: Claude Code, agentic workflows, unit/automated testing
 \end{itemize}
+\end{multicols}
 
 % ============================================================
 %     PROFESSIONAL EXPERIENCE
 % ============================================================
 
 \section{Professional Experience}
-\vspace{3pt}
+\vspace{1pt}
+
+\cventry{Apr 2026 -- Present}{Back-end Developer}{BikeF\'{a}cil}{Curitiba, PR}{}
+{\vspace{1pt}
+\small
 \begin{itemize}
+    \item Refactored a legacy/MVP API into a modular monolith using Vertical Slice Architecture and DDD, reducing coupling and improving maintainability.
+    \item Designed Azure IoT Central integrations (device callbacks, remote commands, shared-secret auth, retry/timeout, audit logging) for a fleet of connected devices.
+    \item Introduced AI-assisted development (Claude Code) into the team's workflow, accelerating delivery and improving code review quality.
+    \item Evolved CI/CD pipelines and messaging services to shorten feedback loops and increase deployment reliability.
+\end{itemize}}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\vspace{4pt}
+
+\cventry{Mar 2024 -- Mar 2026}{Full Stack Developer}{Intelia}{Curitiba, PR}{}
+{\vspace{1pt}
+\small
 \begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-    \item [Achievement or responsibility 4]
-\end{itemize}}}
+    \item Developed and maintained production web applications with PHP/Symfony, from new features to production system evolution.
+    \item Improved Vue.js interfaces using the company's Design System, increasing UI consistency and reducing rework.
+    \item Implemented unit and automated tests that stabilized agile releases and reduced regressions.
+    \item Optimized MySQL queries and schemas to improve application response times.
+\end{itemize}}
 
-\vspace{3pt}
+\vspace{4pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\cventry{Jun 2022 -- Feb 2024}{Full Stack Developer}{CodeByte}{Curitiba, PR}{}
+{\vspace{1pt}
+\small
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-\end{itemize}}}
+    \item Built and maintained front-end applications with Angular and React in multi-project environments.
+    \item Sustained and evolved C\#/.NET APIs, including legacy systems, improving stability and documentation.
+    \item Tuned SQL Server and PostgreSQL queries, stored procedures, and schemas to support performance-critical features.
+\end{itemize}}
 
-\vspace{3pt}
+\vspace{4pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\cventry{Feb 2022 -- Jun 2022}{Full Stack Developer}{CEKSoftware}{Curitiba, PR}{}
+{\vspace{1pt}
+\small
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-\end{itemize}}}
-
-\end{itemize}
+    \item Developed Angular front-end interfaces and maintained REST APIs with Node.js and .NET.
+    \item Managed PostgreSQL databases, including schema updates and query optimization.
+\end{itemize}}
 
 % ============================================================
 %     EDUCATION
@@ -112,19 +117,14 @@
 
 \section{Education}
 \vspace{1pt}
-\begin{itemize}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
+\cventry{2025 -- 2026}{MBA in Software Architecture}{FIAP}{S\~ao Paulo, SP}{}
+{\small Software engineering, system design, and architectural decision-making.}
 
-\vspace{3pt}
+\vspace{2pt}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
-}}
-
-\end{itemize}
+\cventry{2018 -- 2022}{Bachelor's in Computer Engineering}{Universidade Positivo}{Curitiba, PR}{}
+{\small Technology, electronics, and software engineering fundamentals.}
 
 % ============================================================
 %     LANGUAGES
@@ -132,38 +132,9 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 
 \section{Languages}
 \vspace{1pt}
+\small
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
-\end{itemize}
-
-% ============================================================
-%     REFERENCES
-% ============================================================
-
-\section{References}
-\vspace{1pt}
-\begin{itemize}
-\item{Available upon request.}
+\item Portuguese (native), English (professional working proficiency -- technical reading and writing, conversational practice).
 \end{itemize}
 
 \end{document}

@@ -14,8 +14,8 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Name:** Nicolas Martins
 - **Location:** Curitiba, Paraná, Brasil (aceita presencial/híbrido em Curitiba e remoto; não realoca)
 - **Languages:** Português (nativo), Inglês (intermediário - boa leitura técnica, conversação razoável)
-- **Status:** Empregado - Desenvolvedor Back-end Pleno na BikeFácil (desde mai/2026, híbrido), aberto a oportunidades melhores
-- **LinkedIn headline:** "Desenvolvedor Full Stack | PHP, Node.js e C# | Experiência com APIs, sistemas web e manutenção de legado"
+- **Status:** Empregado - Desenvolvedor Back-end Pleno na BikeFácil (desde abr/2026, híbrido), atuando com foco em arquitetura de soluções; aberto a oportunidades melhores
+- **LinkedIn headline:** "Desenvolvedor Back End Pleno | Arquitetura de Software, .NET e Azure IoT Central"
 - **Contact:** nicolas.azul.job@gmail.com · +55 41 99718-5757 · linkedin.com/in/nicolashenrique · nichcm.github.io
 
 ### Education
@@ -26,10 +26,12 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Técnico em Mecânica Industrial** (2014-2016) - FIEP/SESI/SENAI/IEL
 
 ### Professional Experience
-- **Desenvolvedor Back-end Pleno** (mai/2026 - atual) - **BikeFácil** (Curitiba, híbrido)
-  - Desenvolvimento e arquitetura de soluções em .NET 8 e .NET 10
-  - Front-end em React com TypeScript
-  - Desenvolvimento assistido por IA com Claude Code no fluxo de trabalho
+- **Desenvolvedor Back-end Pleno** (abr/2026 - atual) - **BikeFácil** (Curitiba, híbrido)
+  - Arquitetura de soluções e refatoração de API legado/MVP para arquitetura monolítica modular com Vertical Slice Architecture e DDD
+  - Planejamento técnico e refinamento de tarefas junto com stakeholders, traduzindo demandas de negócio em decisões de design
+  - Integração backend com Azure IoT Central: endpoints para callbacks de dispositivos, envio de comandos remotos, segurança por segredo compartilhado, retry/timeout e auditoria
+  - Uso de IA (Claude Code) para desenvolvimento e aprimoramento de entregas do time, com agentes e skills voltados à qualidade de código
+  - Entrega de serviços de mensageria e evolução do CI/CD
 - **Desenvolvedor Full Stack** (mar/2024 - mar/2026) - **Intelia** (Curitiba)
   - PHP/Symfony em produção; interfaces Vue.js com Design System
   - Testes unitários e automatizados; MySQL com foco em performance de queries
@@ -43,9 +45,9 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ### Technical Skills
 - **Primary:** C#/.NET (8 e 10), PHP/Symfony, React com TypeScript, SQL (MySQL, SQL Server, PostgreSQL)
-- **Secondary:** Node.js, Vue.js, HTML5/CSS3; Angular (competente, mas NÃO usar como argumento de venda - ver deal-breakers)
-- **Domain:** arquitetura de software, Domain-Driven Design (DDD), microsserviços, sustentação e evolução de sistemas legados
-- **Software:** Claude Code (desenvolvimento assistido por IA), Git, ambientes ágeis
+- **Secondary:** Node.js, Vue.js, HTML5/CSS3; Angular (competente, mas NÃO usar como argumento de venda - ver deal-breakers); Azure IoT Central; mensageria
+- **Domain:** arquitetura de software, Domain-Driven Design (DDD), Vertical Slice Architecture, microsserviços, sustentação e evolução de sistemas legados
+- **Software:** Claude Code (desenvolvimento assistido por IA), Git, CI/CD, ambientes ágeis
 
 ### Certifications
 - Cursos Alura: JavaScript (Browser e padrões de projeto), jQuery I e II, HTML5 e CSS3 I e II
