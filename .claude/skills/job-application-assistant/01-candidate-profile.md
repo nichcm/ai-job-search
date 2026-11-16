@@ -1,5 +1,5 @@
 ---
-framework_version: 1.0.1
+framework_version: 1.1.1
 ---
 
 # Candidate Profile
@@ -15,9 +15,19 @@ framework_version: 1.0.1
 - **LinkedIn:** https://www.linkedin.com/in/nicolashenrique
 - **GitHub:** https://github.com/nichcm
 - **Portfolio:** https://nichcm.github.io/
-- **Languages:** Portuguese (native), English (professional working proficiency)
 - **Status:** Employed (Desenvolvedor Back-end Pleno at BikeFácil)
 - **Constraints:** Based in Curitiba, Paraná, Brazil; open to remote, hybrid, or local opportunities
+
+### Languages
+<!-- Every language you can work in professionally, with your honest level. Used by the
+Language Gate in 04-job-evaluation.md and by job-scraper/search-queries.md's query-language
+generation. Omit any language you don't actually work in - an undeclared language is treated as
+a hard no, not a gap to smooth over. -->
+
+| Language | Level | Notes |
+|----------|-------|-------|
+| Portuguese | Native | |
+| English | B1/B2 (intermediate) | Good technical reading; reasonable conversation - prefer async/written-first cultures |
 
 ## Education
 
