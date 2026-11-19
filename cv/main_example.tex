@@ -1,6 +1,7 @@
 %% Nicolas Martins - CV (English)
-%% Master reference for back-end / software architecture roles, aligned with
-%% the LinkedIn profile (Nov 2026). Portuguese twin: main_example_pt.tex
+%% One-page master reference for back-end / software architecture roles,
+%% aligned with the LinkedIn profile (Nov 2026). Portuguese twin: main_example_pt.tex
+%% Personal rule: the CV is always ONE page, no Courses or References sections.
 %% Compile with: lualatex main_example.tex
 
 \documentclass[11pt,a4paper,sans]{moderncv}
@@ -14,6 +15,13 @@
 % every name-style macro routes through, so this also works on moderncv 2.3.1
 % (Debian/Ubuntu apt), which has no \firstnamestyle/\lastnamestyle at all.
 \renewcommand*{\namefont}{\fontsize{34}{36}\bfseries\upshape}
+% Title on its own line under the name (banking puts "Name | Title" on one
+% line, which wraps awkwardly when the title is long).
+\renewcommand*{\titlefont}{\fontsize{16}{19}\mdseries\upshape}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\makehead}{\titlestyle{~|~\@title}}{\\[1pt]\titlestyle{\@title}}{}{\PackageError{cv}{could not patch makehead}{}}
+\makeatother
 \colorlet{firstnamecolor}{color1}
 \colorlet{lastnamecolor}{color1}
 \colorlet{namecolor}{color1}
@@ -21,9 +29,7 @@
 
 \usepackage[utf8]{inputenc}
 % pdflatex fallback only (the documented engine is lualatex, which skips this
-% branch). Without T1 font encoding pdflatex builds accented letters with
-% \accent, and the PDF text layer stores them decomposed. \ifpdftex comes from
-% iftex, which every moderncv version loads.
+% branch). \ifpdftex comes from iftex, which every moderncv version loads.
 \ifpdftex\usepackage[T1]{fontenc}\fi
 % moderncv loads hyperref itself in an \AtEndPreamble hook, so \hypersetup
 % must go in an \AtEndPreamble of our own.
@@ -33,21 +39,19 @@
     filecolor=magenta,
     urlcolor=blue,
     pdftitle={Nicolas Martins - CV},
-    % Keep pdfpagemode=UseNone (a FullScreen value here would win over
-    % moderncv's own setting and open the CV in presentation mode).
     pdfpagemode=UseNone,
 }}
 \usepackage[scale=0.82,top=1.2cm,bottom=1.2cm]{geometry}
-\usepackage{needspace}
 
 % personal data
 \name{Nicolas}{Martins}
 \title{Back-end Software Engineer}
-\address{Curitiba, Paran\'{a}, Brazil}{}{}
+\address{Curitiba, PR, Brazil}{}{}
 \phone[mobile]{+55 41 99718-5757}
 \email{nicolas.azul.job@gmail.com}
 \extrainfo{\href{https://www.linkedin.com/in/nicolas-h-martins}{linkedin.com/in/nicolas-h-martins} | \href{https://github.com/nichcm}{github.com/nichcm} | \href{https://nichcm.github.io/}{nichcm.github.io}}
 
+\nopagenumbers{}
 \begin{document}
 
 \makecvtitle
@@ -60,7 +64,7 @@
 %     PROFESSIONAL SUMMARY
 % ============================================================
 
-\small{Back-end Software Engineer with 4+ years of experience, built mainly on C\#/.NET and PHP (Symfony), plus Node.js, focused on untangling complex legacy codebases, diagnosing performance bottlenecks, and designing modular systems that stay reliable in production. Recent work centers on pragmatic modernization: turning fragile MVPs and tangled layered monoliths into maintainable Modular Monoliths with Vertical Slice Architecture and Domain-Driven Design, without the premature overhead of microservices. Engineering decisions driven by trade-off analysis rather than dogma, with a focus on correctness, explicit boundaries, and observability.}
+\small{Back-end Software Engineer with 4+ years building and modernizing production systems, mainly in C\#/.NET and PHP (Symfony). Specialized in turning legacy code into modular, maintainable architectures (Modular Monolith, Vertical Slice Architecture, DDD), SQL performance tuning, and cloud integrations with Azure IoT Central. Uses Claude Code to speed up delivery and raise code quality.}
 
 % ============================================================
 %     TECHNICAL SKILLS
@@ -70,11 +74,11 @@
 \vspace{1pt}
 \small
 \begin{itemize}
-\item \textbf{Languages \& Frameworks}: C\#, .NET / ASP.NET Core, PHP 8+, Symfony, Slim, Node.js, TypeScript, Express, Vue.js, React, Angular
-\item \textbf{Architecture \& Patterns}: Modular Monolith, Vertical Slice Architecture, Domain-Driven Design, Clean Architecture, Event-Driven Architecture, MediatR, CQRS, Multi-tenancy, RESTful APIs, Microservices
-\item \textbf{Data \& Messaging}: PostgreSQL, SQL Server, MySQL, query optimization, stored procedures, in-memory caching, concurrency control, event-driven messaging
-\item \textbf{Cloud \& DevOps}: Microsoft Azure (Azure IoT Central), Docker, Nginx, GitHub Actions, CI/CD pipelines
-\item \textbf{Testing \& AI Workflow}: TDD, unit and integration testing, PHPUnit, xUnit, AI-assisted development with Claude Code
+\item \textbf{Back-end}: C\#, .NET / ASP.NET Core, MediatR, PHP 8+, Symfony, Node.js, REST APIs
+\item \textbf{Architecture}: Modular Monolith, Vertical Slice Architecture, DDD, Clean Architecture, CQRS, Event-Driven, Multi-tenancy
+\item \textbf{Data \& Cloud}: PostgreSQL, SQL Server, MySQL, Azure IoT Central, Docker, GitHub Actions, CI/CD
+\item \textbf{Quality \& AI}: TDD, unit and integration testing (xUnit, PHPUnit), Claude Code
+\item \textbf{Front-end}: TypeScript, React, Vue.js
 \end{itemize}
 
 % ============================================================
@@ -87,61 +91,45 @@
 \cventry{Apr 2026 - Present}{Back-end Software Engineer}{BikeF\'{a}cil}{Curitiba, PR (hybrid)}{}
 {\vspace{1pt}
 \small
-Led the architectural modernization of a legacy/MVP platform into a maintainable Modular Monolith in C\#/.NET, balancing delivery speed with strict domain boundaries.
 \begin{itemize}
-    \item Architected the move from a tangled layered MVC codebase to Vertical Slice Architecture (VSA) and Domain-Driven Design (DDD), organizing autonomous modules around business capabilities rather than technical layers.
-    \item Enforced strict Public/Internal namespace boundaries and decoupled cross-module communication through explicit, traceable messages using the Mediator pattern (MediatR).
-    \item Designed multi-tenancy as a first-class cross-cutting concern, built into the domain model from day one.
-    \item Built resilient cloud-to-hardware integrations with Azure IoT Central: remote device commands, asynchronous callbacks, shared-secret authentication, retry/timeout policies, and full audit logging.
-    \item Delivered event-driven messaging services and evolved CI/CD pipelines to shorten feedback loops and stabilize production deployments.
-    \item Introduced AI-assisted engineering workflows with Claude Code, using the localized context of VSA modules to speed up feature delivery and raise code review quality.
-    \item Worked directly with stakeholders in technical discovery, translating business constraints into architectural trade-offs and actionable sprint deliverables.
+    \item Led the migration of a legacy MVP API to a C\#/.NET Modular Monolith with Vertical Slice Architecture and DDD.
+    \item Enforced clear module boundaries with MediatR messaging and built multi-tenancy into the domain model.
+    \item Built the Azure IoT Central integration: remote device commands, async callbacks, shared-secret auth, retry/timeout, and audit logs.
+    \item Delivered event-driven messaging and improved CI/CD; introduced Claude Code workflows that sped up delivery and code reviews.
+    \item Partnered with stakeholders to turn business needs into technical decisions and sprint plans.
 \end{itemize}}
 
-\vspace{4pt}
+\vspace{3pt}
 
-\needspace{5\baselineskip}
 \cventry{Mar 2024 - Mar 2026}{Software Engineer (Full Stack, PHP/Symfony and Vue.js)}{Intelia}{Curitiba, PR}{}
 {\vspace{1pt}
 \small
 \begin{itemize}
-    \item Designed, maintained, and evolved core back-end features and RESTful APIs with PHP and Symfony, focused on clean code and long-term maintainability.
-    \item Optimized high-load MySQL queries, indexing strategies, and database schemas, directly reducing API response latency in production.
-    \item Established automated testing practices (unit and integration suites) in sprint workflows, reducing production regressions and stabilizing release cycles.
-    \item Rebuilt and standardized Vue.js interfaces aligned with the company's Design System, improving UI consistency and reducing front-end rework.
-    \item Collaborated with product managers and designers on usability and system architecture decisions, recognized as key factors in delivery reliability.
+    \item Built and evolved back-end features and REST APIs in PHP/Symfony for production web applications.
+    \item Reduced API latency by optimizing high-load MySQL queries, indexes, and schemas.
+    \item Introduced unit and integration tests into the sprint workflow, cutting production regressions.
+    \item Standardized Vue.js screens on the company Design System, reducing front-end rework.
 \end{itemize}}
 
-\vspace{4pt}
+\vspace{3pt}
 
-\needspace{5\baselineskip}
 \cventry{Jun 2022 - Feb 2024}{Software Engineer (Full Stack, .NET, React and Angular)}{CodeByte}{Curitiba, PR}{}
 {\vspace{1pt}
 \small
 \begin{itemize}
-    \item Evolved and stabilized production C\#/.NET REST APIs for multi-tenant web applications, refactoring legacy endpoints, improving error handling, and documenting architectural flows.
-    \item Tuned critical SQL Server and PostgreSQL queries, including complex joins, stored procedures, and relational schemas, removing database bottlenecks.
-    \item Built responsive front-end modules in React and Angular across concurrent client projects.
-    \item Contributed to cross-team architecture reviews, helping standardize repository structure, coding conventions, and API contracts across engineering squads.
+    \item Evolved and stabilized C\#/.NET REST APIs for multi-tenant applications, including legacy endpoints.
+    \item Removed database bottlenecks by tuning SQL Server and PostgreSQL queries and stored procedures.
+    \item Helped standardize API contracts and coding conventions across engineering squads.
 \end{itemize}}
 
-\vspace{4pt}
+\vspace{3pt}
 
-\needspace{5\baselineskip}
 \cventry{Feb 2022 - Jun 2022}{Software Engineer (Full Stack)}{CEKSoftware}{Curitiba, PR}{}
 {\vspace{1pt}
 \small
 \begin{itemize}
-    \item Built front-end web interfaces with Angular, TypeScript, Angular Material, and Tailwind CSS.
-    \item Developed and maintained RESTful APIs with Node.js and .NET, integrated with PostgreSQL for schema migrations and query tuning.
+    \item Built REST APIs in Node.js and .NET with PostgreSQL, plus Angular front-end interfaces.
 \end{itemize}}
-
-\vspace{4pt}
-
-\needspace{4\baselineskip}
-\cventry{Feb 2017 - Jul 2021}{Customer Operations and Administrative Support}{QuiteJ\'{a}, Guimar\~{a}es e Advogados Associados, BTCC Conex\~{a}o Cliente, Art Papier}{Curitiba, PR}{}
-{\vspace{1pt}
-\small Early career in customer service, administrative support, and reception, building strong communication, organization, and composure under pressure.}
 
 % ============================================================
 %     EDUCATION
@@ -150,28 +138,9 @@ Led the architectural modernization of a legacy/MVP platform into a maintainable
 \section{Education}
 \vspace{1pt}
 
-\cventry{Jun 2025 - May 2026}{MBA in Software Architecture}{FIAP}{S\~ao Paulo, SP}{}
-{\small Software architecture, software engineering, and architectural decision-making.}
+\cventry{Jun 2025 - May 2026}{MBA in Software Architecture}{FIAP}{S\~ao Paulo, SP}{}{}
 
-\vspace{2pt}
-
-\cventry{2018 - 2022}{Bachelor's in Computer Engineering}{Universidade Positivo}{Curitiba, PR}{}
-{\small Technology, electronics, and software engineering fundamentals.}
-
-\vspace{2pt}
-
-\cventry{2014 - 2016}{Technician in Industrial Mechanics}{FIEP - SESI - SENAI - IEL}{Curitiba, PR}{}{}
-
-% ============================================================
-%     COURSES
-% ============================================================
-
-\section{Courses}
-\vspace{1pt}
-\small
-\begin{itemize}
-\item Alura: JavaScript (Browser and Design Patterns), jQuery (Parts 1 and 2), HTML5 and CSS3 (Parts 1 and 2).
-\end{itemize}
+\cventry{2018 - 2022}{Bachelor's in Computer Engineering}{Universidade Positivo}{Curitiba, PR}{}{}
 
 % ============================================================
 %     LANGUAGES
@@ -179,17 +148,6 @@ Led the architectural modernization of a legacy/MVP platform into a maintainable
 
 \section{Languages}
 \vspace{1pt}
-\small
-\begin{itemize}
-\item Portuguese (native), English (professional working proficiency: strong technical reading and writing, conversational practice).
-\end{itemize}
-
-% ============================================================
-%     REFERENCES
-% ============================================================
-
-\section{References}
-\vspace{1pt}
-\small Available upon request.
+\small Portuguese (native) | English (professional working proficiency)
 
 \end{document}

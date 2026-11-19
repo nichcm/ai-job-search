@@ -12,7 +12,8 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ### Identity
 - **Name:** Nicolas Martins
-- **Location:** Curitiba, Paraná, Brasil (aceita presencial/híbrido em Curitiba e remoto; não realoca)
+- **Location:** Curitiba, Paraná, Brasil (aceita presencial/híbrido em Curitiba e remoto; não realoca). No CV: "Curitiba, PR, Brasil" (sem bairro/endereço)
+- **Idade:** 27 anos (em nov/2026). Vai só no CV em português, sem data de nascimento; o CV em inglês não leva idade
 - **Languages:**
   | Language | Level |
   |----------|-------|
@@ -67,7 +68,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Software:** Claude Code (desenvolvimento assistido por IA), Docker, Nginx, Git, GitHub Actions, CI/CD, TDD (PHPUnit, xUnit), ambientes ágeis
 
 ### Certifications
-- Cursos Alura: JavaScript (Browser e padrões de projeto), jQuery I e II, HTML5 e CSS3 I e II
+- Cursos Alura: JavaScript (Browser e padrões de projeto), jQuery I e II, HTML5 e CSS3 I e II - irrelevantes para o nível atual: NÃO colocar no CV
 
 ### Publications
 - Nenhuma
@@ -131,7 +132,7 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 - [ ] Nice-to-have requirements are highlighted where there is a match
 
 ### Consistency
-- [ ] CV follows the standard 2-page moderncv/banking format
+- [ ] CV follows the moderncv/banking format in **ONE page** (preferência pessoal do Nicolas; sobrepõe a regra de 2 páginas do `05-cv-templates.md`). Sem seções de Cursos/Certificações nem de Referências. Texto enxuto, em linguagem de recrutador: um tópico curto por conquista, verbo de ação + resultado
 - [ ] Cover letter uses cover.cls template and established structure
 - [ ] Tone is consistent across CV and cover letter
 - [ ] No contradictions between CV and cover letter content
@@ -142,12 +143,12 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 - [ ] Agentic coding / AI tooling references mention **Claude Code** by name
 - [ ] Cover letter is addressed to the correct person (or "Dear Hiring Manager" if unknown)
 - [ ] Cover letter fits approximately one page
-- [ ] CV section headings (`\section{...}`) and the References boilerplate line match the CV's language, not left as the English template defaults (see `05-cv-templates.md`)
+- [ ] CV section headings (`\section{...}`) match the CV's language, not left as the English template defaults (see `05-cv-templates.md`); the CV has no References section
 
 ### Compiled PDF verification (MANDATORY - never skip)
 Both documents MUST be compiled and visually inspected via the Read tool on the PDF output. "Looks fine in the .tex" is not acceptable - LaTeX page-break decisions are unpredictable. Iterate until these all pass:
 - [ ] CV compiled with **lualatex** (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors). Cover letter compiled with **xelatex** (cover.cls requires fontspec). If a custom template is active (registered via `/add-template`), compile with its declared command instead — see the `ACTIVE-TEMPLATE` block in `05-cv-templates.md`/`06-cover-letter-templates.md`.
-- [ ] **CV is exactly 2 pages** - not 1, not 3
+- [ ] **CV is exactly 1 page** - never 2 (cut by relevance, never by shrinking fonts/margins; use `\nopagenumbers{}`)
 - [ ] **No orphaned `\cventry` titles** - a job/education title must never sit at the bottom of a page with its bullets spilling to the next page. Use `\needspace{5\baselineskip}` before each `\cventry` to prevent this, and `\enlargethispage{2-3\baselineskip}` to rescue a trailing section that just barely spills
 - [ ] **Cover letter is exactly 1 page** - signature block must fit with the body, never overflow
 - [ ] **Cover letter bullet font matches body font** - `\lettercontent{}` must not wrap `\begin{itemize}...\end{itemize}` (the command's trailing `\\` errors on `\end{itemize}`, and moving itemize outside loses the Raleway font). Standard pattern: close `\lettercontent{}`, then wrap the list in `{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/, BoldFont = Raleway-Bold]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont \begin{itemize}...\end{itemize}\par}`
