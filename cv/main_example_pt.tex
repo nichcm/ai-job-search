@@ -1,0 +1,184 @@
+%% Nicolas Martins - Currículo (Português)
+%% Versão de referência para vagas de back-end / arquitetura de software,
+%% alinhada ao perfil do LinkedIn (nov/2026). Versão em inglês: main_example.tex
+%% Compilar com: lualatex main_example_pt.tex
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+% Force the name and section headings to render in moderncv blue (color1).
+% See main_example.tex for why these overrides are needed.
+\renewcommand*{\namefont}{\fontsize{34}{36}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\ifpdftex\usepackage[T1]{fontenc}\fi
+\usepackage[brazil]{babel}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Nicolas Martins - Currículo},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.82,top=1.2cm,bottom=1.2cm]{geometry}
+\usepackage{needspace}
+
+% dados pessoais
+\name{Nicolas}{Martins}
+\title{Engenheiro de Software Back-end}
+\address{Curitiba, Paraná, Brasil}{}{}
+\phone[mobile]{+55 41 99718-5757}
+\email{nicolas.azul.job@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/nicolas-h-martins}{linkedin.com/in/nicolas-h-martins} | \href{https://github.com/nichcm}{github.com/nichcm} | \href{https://nichcm.github.io/}{nichcm.github.io}}
+
+\begin{document}
+
+\makecvtitle
+
+\vspace{-14pt}
+{\centering\small\textbf{\color{color1}C\#/.NET, PHP (Symfony) \& TypeScript | Monólitos Modulares, DDD \& Integrações em Nuvem}\par}
+\vspace{6pt}
+
+% ============================================================
+%     RESUMO PROFISSIONAL
+% ============================================================
+
+\small{Engenheiro de Software Back-end com mais de 4 anos de experiência, principalmente em C\#/.NET e PHP (Symfony), além de Node.js, focado em descomplicar bases de código legadas complexas, diagnosticar gargalos de performance e projetar sistemas modulares que se mantêm confiáveis em produção. Meu trabalho recente se concentra na modernização pragmática: transformar MVPs frágeis e monólitos em camadas emaranhados em Monólitos Modulares sustentáveis, com Vertical Slice Architecture e Domain-Driven Design, sem a sobrecarga prematura de microsserviços. Decisões de engenharia guiadas por análise de trade-offs, e não por dogmas, com foco em correção, fronteiras explícitas e observabilidade.}
+
+% ============================================================
+%     COMPETÊNCIAS TÉCNICAS
+% ============================================================
+
+\section{Competências Técnicas}
+\vspace{1pt}
+\small
+\begin{itemize}
+\item \textbf{Linguagens e Frameworks}: C\#, .NET / ASP.NET Core, PHP 8+, Symfony, Slim, Node.js, TypeScript, Express, Vue.js, React, Angular
+\item \textbf{Arquitetura e Padrões}: Monólito Modular, Vertical Slice Architecture, Domain-Driven Design, Clean Architecture, Event-Driven Architecture, MediatR, CQRS, Multi-tenancy, APIs RESTful, Microsserviços
+\item \textbf{Dados e Mensageria}: PostgreSQL, SQL Server, MySQL, otimização de consultas, stored procedures, cache em memória, controle de concorrência, mensageria orientada a eventos
+\item \textbf{Cloud e DevOps}: Microsoft Azure (Azure IoT Central), Docker, Nginx, GitHub Actions, pipelines de CI/CD
+\item \textbf{Testes e IA}: TDD, testes unitários e de integração, PHPUnit, xUnit, desenvolvimento assistido por IA com Claude Code
+\end{itemize}
+
+% ============================================================
+%     EXPERIÊNCIA PROFISSIONAL
+% ============================================================
+
+\section{Experiência Profissional}
+\vspace{1pt}
+
+\cventry{abr 2026 - atual}{Engenheiro de Software Back-end}{BikeFácil}{Curitiba, PR (híbrido)}{}
+{\vspace{1pt}
+\small
+Liderei a modernização arquitetural de uma plataforma legada/MVP para um Monólito Modular sustentável em C\#/.NET, equilibrando velocidade de entrega e fronteiras de domínio rigorosas.
+\begin{itemize}
+    \item Arquitetei a transição de uma base de código MVC em camadas emaranhadas para Vertical Slice Architecture (VSA) e Domain-Driven Design (DDD), organizando módulos autônomos em torno de capacidades de negócio, e não de camadas técnicas.
+    \item Impus fronteiras rígidas de namespaces Public/Internal e desacoplei a comunicação entre módulos por mensagens explícitas e rastreáveis, usando o padrão Mediator (MediatR).
+    \item Projetei multi-tenancy como preocupação transversal de primeira classe, presente no modelo de domínio desde o primeiro dia.
+    \item Desenvolvi integrações resilientes entre nuvem e hardware com Azure IoT Central: comandos remotos para dispositivos, callbacks assíncronos, autenticação por segredo compartilhado, políticas de retry/timeout e logs de auditoria completos.
+    \item Construí serviços de mensageria orientados a eventos e evoluí os pipelines de CI/CD para encurtar os ciclos de feedback e estabilizar os deploys em produção.
+    \item Introduzi fluxos de engenharia assistidos por IA com Claude Code, aproveitando o contexto localizado dos módulos VSA para acelerar a entrega de funcionalidades e elevar a qualidade do code review.
+    \item Atuei diretamente com stakeholders na descoberta técnica, traduzindo restrições de negócio em trade-offs arquiteturais e entregas acionáveis de sprint.
+\end{itemize}}
+
+\vspace{4pt}
+
+\needspace{5\baselineskip}
+\cventry{mar 2024 - mar 2026}{Engenheiro de Software (Full Stack, PHP/Symfony e Vue.js)}{Intelia}{Curitiba, PR}{}
+{\vspace{1pt}
+\small
+\begin{itemize}
+    \item Projetei, mantive e evoluí funcionalidades centrais do back-end e APIs RESTful com PHP e Symfony, com foco em código limpo e manutenibilidade de longo prazo.
+    \item Otimizei consultas MySQL de alta carga, estratégias de indexação e schemas de banco de dados, reduzindo diretamente a latência de resposta da API em produção.
+    \item Estabeleci práticas de testes automatizados (suítes unitárias e de integração) nos fluxos das sprints, reduzindo regressões em produção e estabilizando os ciclos de release.
+    \item Reconstruí e padronizei interfaces Vue.js alinhadas ao Design System da empresa, melhorando a consistência da UI e reduzindo retrabalho no front-end.
+    \item Colaborei com product managers e designers em decisões de usabilidade e arquitetura de sistema, reconhecidas como fatores-chave para a confiabilidade das entregas.
+\end{itemize}}
+
+\vspace{4pt}
+
+\needspace{5\baselineskip}
+\cventry{jun 2022 - fev 2024}{Engenheiro de Software (Full Stack, .NET, React e Angular)}{CodeByte}{Curitiba, PR}{}
+{\vspace{1pt}
+\small
+\begin{itemize}
+    \item Evoluí e estabilizei APIs REST em C\#/.NET de aplicações web multi-tenant em produção, refatorando endpoints legados, melhorando o tratamento de erros e documentando fluxos arquiteturais.
+    \item Ajustei a performance de consultas críticas em SQL Server e PostgreSQL, incluindo joins complexos, stored procedures e schemas relacionais, eliminando gargalos no banco de dados.
+    \item Construí módulos front-end responsivos em React e Angular em projetos simultâneos de clientes.
+    \item Contribuí em revisões de arquitetura entre equipes, ajudando a padronizar a estrutura de repositórios, as convenções de código e os contratos de API entre os squads de engenharia.
+\end{itemize}}
+
+\vspace{4pt}
+
+\needspace{5\baselineskip}
+\cventry{fev 2022 - jun 2022}{Engenheiro de Software (Full Stack)}{CEKSoftware}{Curitiba, PR}{}
+{\vspace{1pt}
+\small
+\begin{itemize}
+    \item Construí interfaces web front-end com Angular, TypeScript, Angular Material e Tailwind CSS.
+    \item Desenvolvi e mantive APIs RESTful com Node.js e .NET, integradas a bancos PostgreSQL, com migrações de schema e ajuste de consultas.
+\end{itemize}}
+
+\vspace{4pt}
+
+\needspace{4\baselineskip}
+\cventry{fev 2017 - jul 2021}{Operações com Clientes e Suporte Administrativo}{QuiteJá, Guimarães e Advogados Associados, BTCC Conexão Cliente, Art Papier}{Curitiba, PR}{}
+{\vspace{1pt}
+\small Início de carreira em atendimento ao cliente, suporte administrativo e recepção, onde desenvolvi comunicação, organização e profissionalismo sob pressão.}
+
+% ============================================================
+%     FORMAÇÃO ACADÊMICA
+% ============================================================
+
+\section{Formação Acadêmica}
+\vspace{1pt}
+
+\cventry{jun 2025 - mai 2026}{MBA em Arquitetura de Software}{FIAP}{São Paulo, SP}{}
+{\small Arquitetura de software, engenharia de software e tomada de decisão arquitetural.}
+
+\vspace{2pt}
+
+\cventry{2018 - 2022}{Bacharelado em Engenharia de Computação}{Universidade Positivo}{Curitiba, PR}{}
+{\small Tecnologia, eletrônica e fundamentos de engenharia de software.}
+
+\vspace{2pt}
+
+\cventry{2014 - 2016}{Técnico em Mecânica Industrial}{FIEP - SESI - SENAI - IEL}{Curitiba, PR}{}{}
+
+% ============================================================
+%     CURSOS
+% ============================================================
+
+\section{Cursos}
+\vspace{1pt}
+\small
+\begin{itemize}
+\item Alura: JavaScript (Conhecendo o Browser e padrões de projeto), jQuery (partes 1 e 2), HTML5 e CSS3 (partes 1 e 2).
+\end{itemize}
+
+% ============================================================
+%     IDIOMAS
+% ============================================================
+
+\section{Idiomas}
+\vspace{1pt}
+\small
+\begin{itemize}
+\item Português (nativo), Inglês (profissional: boa leitura e escrita técnica, conversação em desenvolvimento).
+\end{itemize}
+
+% ============================================================
+%     REFERÊNCIAS
+% ============================================================
+
+\section{Referências}
+\vspace{1pt}
+\small Disponíveis mediante solicitação.
+
+\end{document}

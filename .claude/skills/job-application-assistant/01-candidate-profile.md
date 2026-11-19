@@ -1,5 +1,5 @@
 ---
-framework_version: 1.1.1
+framework_version: 1.1.2
 ---
 
 # Candidate Profile
@@ -12,10 +12,11 @@ framework_version: 1.1.1
 - **Location:** Curitiba, Paraná, Brasil
 - **Phone:** +55 41 99718-5757
 - **Email:** nicolas.azul.job@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/nicolashenrique
+- **LinkedIn:** https://www.linkedin.com/in/nicolas-h-martins
+- **LinkedIn headline:** Back-end Software Engineer | C# / .NET, PHP (Symfony) & TypeScript | Modular Monoliths, DDD & Cloud Integrations
 - **GitHub:** https://github.com/nichcm
 - **Portfolio:** https://nichcm.github.io/
-- **Status:** Employed (Desenvolvedor Back-end Pleno at BikeFácil)
+- **Status:** Employed (Back-end Software Engineer at BikeFácil; formal title: Desenvolvedor Back-end Pleno)
 - **Constraints:** Based in Curitiba, Paraná, Brazil; open to remote, hybrid, or local opportunities
 
 ### Languages
@@ -33,41 +34,45 @@ a hard no, not a gap to smooth over. -->
 
 | Degree | Period | Institution | Key Topics |
 |--------|--------|-------------|------------|
-| MBA in Software Architecture | Jun 2025 - May 2026 | FIAP | Software architecture, system design, engineering leadership |
+| MBA in Software Architecture | Jun 2025 - May 2026 | FIAP | Software architecture, software engineering, architectural decision-making |
 | Bachelor's in Computer Engineering | 2018 - 2022 | Universidade Positivo | Technology, electronics, software engineering |
 | Industrial Mechanics Technician | 2014 - 2016 | FIEP - SESI - SENAI - IEL | Industrial mechanics, technical operations |
 
 ## Professional Experience
 
-### Desenvolvedor Back-end Pleno - BikeFácil (Apr 2026 - Present)
-Curitiba, Paraná, Brasil
-- Architected and refactored a legacy/MVP API into a modular monolith using Vertical Slice Architecture and Domain-Driven Design (DDD).
-- Led technical planning and task refinement with stakeholders, translating business needs into design decisions.
-- Built backend integrations with Azure IoT Central: device callbacks, remote commands, shared-secret security, retry/timeout policies, and audit logging.
-- Leveraged AI (Claude Code) with agents and skills to accelerate team deliveries and improve code quality.
-- Delivered messaging services and evolved CI/CD pipelines.
+<!-- CV/LinkedIn titles follow the LinkedIn profile (updated Nov 2026). The formal
+contract title is kept in parentheses for background checks and application forms. -->
 
-### Desenvolvedor Full Stack - Intelia (Mar 2024 - Mar 2026)
-Curitiba, Paraná, Brasil
-- Developed and maintained web applications using PHP with Symfony, from new feature conception to production system evolution.
-- Maintained and improved Vue.js interfaces focused on usability and visual consistency through the company's Design System.
-- Implemented unit and automated tests to stabilize deliveries in agile cycles.
-- Actively participated in architecture decisions and usability improvements, recognized by the product team.
-- Worked with MySQL with attention to query performance.
+### Back-end Software Engineer - BikeFácil (Apr 2026 - Present)
+Curitiba, Paraná, Brasil (hybrid). Formal title: Desenvolvedor Back-end Pleno.
+- Led the architectural modernization of a legacy/MVP platform into a maintainable Modular Monolith in C#/.NET, balancing delivery speed with strict domain boundaries.
+- Architected the move from a tangled layered MVC codebase to Vertical Slice Architecture (VSA) and Domain-Driven Design (DDD), organizing autonomous modules around business capabilities rather than technical layers.
+- Enforced strict Public/Internal namespace boundaries and decoupled cross-module communication through explicit, traceable messages using the Mediator pattern (MediatR).
+- Designed multi-tenancy as a first-class cross-cutting concern, built into the domain model from day one.
+- Built resilient cloud-to-hardware integrations with Azure IoT Central: remote device commands, asynchronous callbacks, shared-secret authentication, retry/timeout policies, and full audit logging.
+- Delivered event-driven messaging services and evolved CI/CD pipelines to shorten feedback loops and stabilize production deployments.
+- Introduced AI-assisted engineering workflows with Claude Code (agents and skills focused on code quality), using the localized context of VSA modules to speed up feature delivery and raise code review quality.
+- Worked directly with stakeholders in technical discovery and task refinement, translating business constraints into architectural trade-offs and actionable sprint deliverables.
 
-### Desenvolvedor Full Stack - CodeByte (Jun 2022 - Feb 2024)
-Curitiba, Paraná, Brasil
-- Built front-end applications using Angular and React.
-- Sustained and evolved C#/.NET APIs, including legacy systems.
-- Implemented technical improvements and code organization initiatives.
-- Worked with SQL Server and PostgreSQL (queries, procedures, and performance tuning).
-- Contributed to system architecture design and maintenance.
+### Software Engineer (Full Stack, PHP/Symfony and Vue.js) - Intelia (Mar 2024 - Mar 2026)
+Curitiba, Paraná, Brasil. Formal title: Desenvolvedor Full Stack.
+- Designed, maintained, and evolved core back-end features and RESTful APIs with PHP and Symfony, focused on clean code and long-term maintainability.
+- Optimized high-load MySQL queries, indexing strategies, and database schemas, directly reducing API response latency in production.
+- Established automated testing practices (unit and integration suites) in sprint workflows, reducing production regressions and stabilizing release cycles.
+- Rebuilt and standardized Vue.js interfaces aligned with the company's Design System, improving UI consistency and reducing front-end rework.
+- Collaborated with product managers and designers on usability and system architecture decisions, recognized as key factors in delivery reliability.
 
-### Desenvolvedor Full Stack - CEKSoftware (Feb 2022 - Jun 2022)
-Curitiba, Paraná, Brasil
-- Developed Angular front-end interfaces.
-- Maintained REST APIs using Node.js and .NET.
-- Worked with PostgreSQL databases.
+### Software Engineer (Full Stack, .NET, React and Angular) - CodeByte (Jun 2022 - Feb 2024)
+Curitiba, Paraná, Brasil. Formal title: Desenvolvedor Full Stack.
+- Evolved and stabilized production C#/.NET REST APIs for multi-tenant web applications, refactoring legacy endpoints, improving error handling, and documenting architectural flows.
+- Tuned critical SQL Server and PostgreSQL queries, including complex joins, stored procedures, and relational schemas, removing database bottlenecks.
+- Built responsive front-end modules in React and Angular across concurrent client projects.
+- Contributed to cross-team architecture reviews, helping standardize repository structure, coding conventions, and API contracts across engineering squads.
+
+### Software Engineer (Full Stack) - CEKSoftware (Feb 2022 - Jun 2022)
+Curitiba, Paraná, Brasil. Formal title: Desenvolvedor Full Stack.
+- Built front-end web interfaces with Angular, TypeScript, Angular Material, and Tailwind CSS.
+- Developed and maintained RESTful APIs with Node.js and .NET, integrated with PostgreSQL for schema migrations and query tuning.
 
 ### Auxiliar Administrativo - QuiteJá (Jul 2019 - Jul 2021)
 Curitiba, Paraná, Brasil
@@ -95,29 +100,40 @@ Pinhais, Paraná, Brasil
 ## Technical Skills
 
 ### Programming & Frameworks
-- **C# / .NET** (advanced): ASP.NET Core, Web API, legacy .NET maintenance
-- **PHP** (advanced): Symfony, web application development
-- **JavaScript / TypeScript** (advanced): React, Angular, Vue.js, jQuery, Node.js
-- **HTML5 / CSS3** (intermediate): responsive layouts, design systems
+<!-- Ranked by professional experience: C#/.NET first (~3 years: CodeByte, CEKSoftware,
+BikeFácil), PHP/Symfony second (2 years 1 month at Intelia). Present PHP as the second
+main stack in CVs and cover letters, right after .NET. -->
+- **C# / .NET** (advanced, main stack, ~3 years): ASP.NET Core, Web API, MediatR, legacy .NET maintenance
+- **PHP 8+** (advanced, second main stack, 2+ years in production at Intelia): Symfony, Slim, web application development
+- **JavaScript / TypeScript** (advanced): Node.js, Express, React, Vue.js, Angular (Angular Material), jQuery
+- **HTML5 / CSS3** (intermediate): responsive layouts, Tailwind CSS, design systems
 - **Python** (foundational): general scripting and tooling
 
 ### Architecture & Practices
-- Domain-Driven Design (DDD)
+- Modular Monolith
 - Vertical Slice Architecture
+- Domain-Driven Design (DDD)
+- Clean Architecture
+- Event-Driven Architecture
+- CQRS and the Mediator pattern (MediatR)
+- Multi-tenancy (modeled in the domain)
 - Microservices
-- REST API design
+- RESTful API design
 - Agile / Scrum
-- Unit and automated testing
-- CI/CD pipelines
+- TDD, unit and integration testing (PHPUnit, xUnit)
+- CI/CD pipelines (GitHub Actions)
 
 ### Cloud & Platforms
 - Microsoft Azure (Azure IoT Central, backend integrations)
-- Git, GitHub
+- Docker, Nginx
+- Git, GitHub, GitHub Actions
 
 ### Databases
 - SQL Server
 - PostgreSQL
 - MySQL
+- Query optimization, indexing strategies, stored procedures
+- In-memory caching, concurrency control (atomic locking in financial flows; LinkedIn summary, role not specified)
 
 ### Tools & AI
 - Claude Code and AI-assisted development workflows

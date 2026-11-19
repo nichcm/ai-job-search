@@ -25,9 +25,10 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
   04-job-evaluation.md's Language Gate. -->
 - **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** Empregado - Desenvolvedor Back-end Pleno na BikeFácil (desde abr/2026, híbrido), atuando com foco em arquitetura de soluções; aberto a oportunidades melhores
-- **LinkedIn headline:** "Desenvolvedor Back End Pleno | Arquitetura de Software, .NET e Azure IoT Central"
-- **Contact:** nicolas.azul.job@gmail.com · +55 41 99718-5757 · linkedin.com/in/nicolashenrique · nichcm.github.io
+- **Status:** Empregado - Back-end Software Engineer na BikeFácil (cargo formal: Desenvolvedor Back-end Pleno; desde abr/2026, híbrido), atuando com foco em arquitetura de soluções; aberto a oportunidades melhores
+- **LinkedIn headline:** "Back-end Software Engineer | C# / .NET, PHP (Symfony) & TypeScript | Modular Monoliths, DDD & Cloud Integrations"
+- **Contact:** nicolas.azul.job@gmail.com · +55 41 99718-5757 · linkedin.com/in/nicolas-h-martins · github.com/nichcm · nichcm.github.io
+- **CV titles:** CVs usam os cargos do LinkedIn (Back-end Software Engineer / Software Engineer (Full Stack)); o cargo formal fica registrado entre parênteses abaixo
 
 ### Education
 - **Pós-graduação em Software Architecture** (2025-2026) - FIAP
@@ -37,28 +38,33 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Técnico em Mecânica Industrial** (2014-2016) - FIEP/SESI/SENAI/IEL
 
 ### Professional Experience
-- **Desenvolvedor Back-end Pleno** (abr/2026 - atual) - **BikeFácil** (Curitiba, híbrido)
-  - Arquitetura de soluções e refatoração de API legado/MVP para arquitetura monolítica modular com Vertical Slice Architecture e DDD
-  - Planejamento técnico e refinamento de tarefas junto com stakeholders, traduzindo demandas de negócio em decisões de design
-  - Integração backend com Azure IoT Central: endpoints para callbacks de dispositivos, envio de comandos remotos, segurança por segredo compartilhado, retry/timeout e auditoria
-  - Uso de IA (Claude Code) para desenvolvimento e aprimoramento de entregas do time, com agentes e skills voltados à qualidade de código
-  - Entrega de serviços de mensageria e evolução do CI/CD
-- **Desenvolvedor Full Stack** (mar/2024 - mar/2026) - **Intelia** (Curitiba)
-  - PHP/Symfony em produção; interfaces Vue.js com Design System
-  - Testes unitários e automatizados; MySQL com foco em performance de queries
-  - Participação ativa em decisões de arquitetura, reconhecida pelo time de produto
-- **Desenvolvedor Full Stack** (jun/2022 - fev/2024) - **CodeByte** (Curitiba)
-  - Front-end em Angular e React; sustentação e evolução de APIs C#/.NET incluindo legados
-  - SQL Server e PostgreSQL: queries, procedures e ajustes de performance
-- **Desenvolvedor Full Stack** (fev/2022 - jun/2022) - **CEKSoftware** (Curitiba)
-  - Interfaces Angular, APIs REST em Node.js e .NET, PostgreSQL
+- **Back-end Software Engineer** (abr/2026 - atual) - **BikeFácil** (Curitiba, híbrido) - cargo formal: Desenvolvedor Back-end Pleno
+  - Liderou a modernização de plataforma legado/MVP para Monólito Modular em C#/.NET, com Vertical Slice Architecture e DDD (módulos por capacidade de negócio)
+  - Fronteiras rígidas de namespaces Public/Internal; comunicação entre módulos por mensagens explícitas via MediatR
+  - Multi-tenancy modelado no domínio desde o primeiro dia
+  - Integração com Azure IoT Central: comandos remotos, callbacks assíncronos, segredo compartilhado, retry/timeout e auditoria
+  - Serviços de mensageria orientados a eventos e evolução do CI/CD
+  - Fluxos assistidos por IA com Claude Code (agentes e skills de qualidade de código)
+  - Descoberta técnica e refinamento com stakeholders, traduzindo restrições de negócio em trade-offs arquiteturais
+- **Software Engineer (Full Stack, PHP/Symfony e Vue.js)** (mar/2024 - mar/2026) - **Intelia** (Curitiba) - cargo formal: Desenvolvedor Full Stack
+  - Back-end e APIs RESTful em PHP/Symfony; interfaces Vue.js padronizadas no Design System
+  - Otimização de queries MySQL de alta carga, indexação e schemas (redução de latência da API)
+  - Testes automatizados (unitários e de integração) nas sprints, reduzindo regressões
+  - Decisões de usabilidade e arquitetura com PMs e designers, reconhecidas pelo time de produto
+- **Software Engineer (Full Stack, .NET, React e Angular)** (jun/2022 - fev/2024) - **CodeByte** (Curitiba) - cargo formal: Desenvolvedor Full Stack
+  - Evolução de APIs REST C#/.NET de aplicações multi-tenant, incluindo legados (tratamento de erros, documentação)
+  - SQL Server e PostgreSQL: joins complexos, procedures e performance
+  - Front-end em React e Angular; revisões de arquitetura entre squads (padrões de repositório, código e contratos de API)
+- **Software Engineer (Full Stack)** (fev/2022 - jun/2022) - **CEKSoftware** (Curitiba) - cargo formal: Desenvolvedor Full Stack
+  - Interfaces Angular (TypeScript, Angular Material, Tailwind CSS); APIs RESTful em Node.js e .NET com PostgreSQL
 - **Cargos anteriores (2017-2021):** atendimento ao cliente e administrativo (QuiteJá, Guimarães e Advogados, BTCC, Art Papier) - evidência de comunicação e organização; manter breve em CVs
 
 ### Technical Skills
-- **Primary:** C#/.NET (8 e 10), PHP/Symfony, React com TypeScript, SQL (MySQL, SQL Server, PostgreSQL)
-- **Secondary:** Node.js, Vue.js, HTML5/CSS3; Angular (competente, mas NÃO usar como argumento de venda - ver deal-breakers); Azure IoT Central; mensageria
-- **Domain:** arquitetura de software, Domain-Driven Design (DDD), Vertical Slice Architecture, microsserviços, sustentação e evolução de sistemas legados
-- **Software:** Claude Code (desenvolvimento assistido por IA), Git, CI/CD, ambientes ágeis
+- **Experience ranking (por tempo de uso profissional):** 1º C#/.NET (CodeByte, CEKSoftware, BikeFácil, ~3 anos) · 2º PHP/Symfony (Intelia, 2 anos e 1 mês) · depois Node.js, front-end (React, Vue.js, Angular). Em CVs e cartas, PHP aparece como a segunda stack principal, logo após .NET.
+- **Primary:** C#/.NET (8 e 10), ASP.NET Core, MediatR, PHP 8+/Symfony, TypeScript, React, SQL (MySQL, SQL Server, PostgreSQL)
+- **Secondary:** Node.js/Express, Slim, Vue.js, HTML5/CSS3, Tailwind CSS; Angular (competente, mas NÃO usar como argumento de venda - ver deal-breakers); Azure IoT Central; mensageria orientada a eventos
+- **Domain:** arquitetura de software, Monólito Modular, Vertical Slice Architecture, Domain-Driven Design (DDD), Clean Architecture, Event-Driven Architecture, CQRS, multi-tenancy, microsserviços, cache em memória, controle de concorrência (locking atômico em fluxos financeiros), sustentação e evolução de sistemas legados
+- **Software:** Claude Code (desenvolvimento assistido por IA), Docker, Nginx, Git, GitHub Actions, CI/CD, TDD (PHPUnit, xUnit), ambientes ágeis
 
 ### Certifications
 - Cursos Alura: JavaScript (Browser e padrões de projeto), jQuery I e II, HTML5 e CSS3 I e II

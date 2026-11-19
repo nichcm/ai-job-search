@@ -1,5 +1,6 @@
-%% Nicolas Martins - CV
-%% One-page master reference for back-end / software architecture roles.
+%% Nicolas Martins - CV (English)
+%% Master reference for back-end / software architecture roles, aligned with
+%% the LinkedIn profile (Nov 2026). Portuguese twin: main_example_pt.tex
 %% Compile with: lualatex main_example.tex
 
 \documentclass[11pt,a4paper,sans]{moderncv}
@@ -21,49 +22,45 @@
 \usepackage[utf8]{inputenc}
 % pdflatex fallback only (the documented engine is lualatex, which skips this
 % branch). Without T1 font encoding pdflatex builds accented letters with
-% \accent, and the PDF text layer stores them decomposed - `e` + U+0300 rather
-% than U+00E8 - so an ATS keyword match on "Genève" fails while the page looks
-% right. moderncv 2.5 loads T1 itself under pdflatex; 2.3.1 (Debian/Ubuntu apt)
-% does not. \ifpdftex comes from iftex, which every moderncv version loads.
+% \accent, and the PDF text layer stores them decomposed. \ifpdftex comes from
+% iftex, which every moderncv version loads.
 \ifpdftex\usepackage[T1]{fontenc}\fi
 % moderncv loads hyperref itself in an \AtEndPreamble hook, so \hypersetup
-% must go in an \AtEndPreamble of our own: on moderncv < 2.4 a top-level
-% \usepackage{hyperref} clashes with the class's own
-% \RequirePackage[unicode]{hyperref}. From 2.4.0 the class passes its options
-% through \PassOptionsToPackage instead, which is what removes that clash.
+% must go in an \AtEndPreamble of our own.
 \AtEndPreamble{\hypersetup{
     colorlinks=true,
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
     pdftitle={Nicolas Martins - CV},
-    % Keep pdfpagemode=UseNone: this block runs after moderncv's own
-    % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
-    % value here would win and open every CV in fullscreen presentation mode.
+    % Keep pdfpagemode=UseNone (a FullScreen value here would win over
+    % moderncv's own setting and open the CV in presentation mode).
     pdfpagemode=UseNone,
 }}
 \usepackage[scale=0.82,top=1.2cm,bottom=1.2cm]{geometry}
-\usepackage{import}
-\usepackage{multicol}
+\usepackage{needspace}
 
 % personal data
 \name{Nicolas}{Martins}
+\title{Back-end Software Engineer}
 \address{Curitiba, Paran\'{a}, Brazil}{}{}
 \phone[mobile]{+55 41 99718-5757}
 \email{nicolas.azul.job@gmail.com}
-\extrainfo{\href{https://www.linkedin.com/in/nicolashenrique}{LinkedIn} | \href{https://github.com/nichcm}{GitHub} | \href{https://nichcm.github.io/}{Portfolio}}
+\extrainfo{\href{https://www.linkedin.com/in/nicolas-h-martins}{linkedin.com/in/nicolas-h-martins} | \href{https://github.com/nichcm}{github.com/nichcm} | \href{https://nichcm.github.io/}{nichcm.github.io}}
 
 \begin{document}
 
 \makecvtitle
 
-\vspace{-10pt}
+\vspace{-14pt}
+{\centering\small\textbf{\color{color1}C\#/.NET, PHP (Symfony) \& TypeScript | Modular Monoliths, DDD \& Cloud Integrations}\par}
+\vspace{6pt}
 
 % ============================================================
 %     PROFESSIONAL SUMMARY
 % ============================================================
 
-\small{Back-end Developer with 4+ years of experience delivering web applications across .NET, PHP/Symfony, and Node.js. Track record of refactoring legacy/MVP systems into modular architectures using DDD and Vertical Slice Architecture. Experienced in Azure IoT Central integrations, event-driven messaging, CI/CD evolution, and AI-assisted development with Claude Code.}
+\small{Back-end Software Engineer with 4+ years of experience, built mainly on C\#/.NET and PHP (Symfony), plus Node.js, focused on untangling complex legacy codebases, diagnosing performance bottlenecks, and designing modular systems that stay reliable in production. Recent work centers on pragmatic modernization: turning fragile MVPs and tangled layered monoliths into maintainable Modular Monoliths with Vertical Slice Architecture and Domain-Driven Design, without the premature overhead of microservices. Engineering decisions driven by trade-off analysis rather than dogma, with a focus on correctness, explicit boundaries, and observability.}
 
 % ============================================================
 %     TECHNICAL SKILLS
@@ -71,17 +68,14 @@
 
 \section{Technical Skills}
 \vspace{1pt}
-\begin{multicols}{2}
 \small
 \begin{itemize}
-\item \textbf{Back-end}: C\#/.NET, ASP.NET Core, PHP/Symfony, Node.js, REST APIs
-\item \textbf{Architecture}: DDD, Vertical Slice Architecture, microservices, clean architecture
-\item \textbf{Front-end}: React, Angular, Vue.js, TypeScript, HTML5/CSS3
-\item \textbf{Databases}: SQL Server, PostgreSQL, MySQL, query optimization
-\item \textbf{Cloud/DevOps}: Azure IoT Central, CI/CD, Git, GitHub
-\item \textbf{AI/Tooling}: Claude Code, agentic workflows, unit/automated testing
+\item \textbf{Languages \& Frameworks}: C\#, .NET / ASP.NET Core, PHP 8+, Symfony, Slim, Node.js, TypeScript, Express, Vue.js, React, Angular
+\item \textbf{Architecture \& Patterns}: Modular Monolith, Vertical Slice Architecture, Domain-Driven Design, Clean Architecture, Event-Driven Architecture, MediatR, CQRS, Multi-tenancy, RESTful APIs, Microservices
+\item \textbf{Data \& Messaging}: PostgreSQL, SQL Server, MySQL, query optimization, stored procedures, in-memory caching, concurrency control, event-driven messaging
+\item \textbf{Cloud \& DevOps}: Microsoft Azure (Azure IoT Central), Docker, Nginx, GitHub Actions, CI/CD pipelines
+\item \textbf{Testing \& AI Workflow}: TDD, unit and integration testing, PHPUnit, xUnit, AI-assisted development with Claude Code
 \end{itemize}
-\end{multicols}
 
 % ============================================================
 %     PROFESSIONAL EXPERIENCE
@@ -90,48 +84,64 @@
 \section{Professional Experience}
 \vspace{1pt}
 
-\cventry{Apr 2026 -- Present}{Back-end Developer}{BikeF\'{a}cil}{Curitiba, PR}{}
+\cventry{Apr 2026 - Present}{Back-end Software Engineer}{BikeF\'{a}cil}{Curitiba, PR (hybrid)}{}
 {\vspace{1pt}
 \small
+Led the architectural modernization of a legacy/MVP platform into a maintainable Modular Monolith in C\#/.NET, balancing delivery speed with strict domain boundaries.
 \begin{itemize}
-    \item Refactored a legacy/MVP API into a modular monolith using Vertical Slice Architecture and DDD, reducing coupling and improving maintainability.
-    \item Designed Azure IoT Central integrations (device callbacks, remote commands, shared-secret auth, retry/timeout, audit logging) for a fleet of connected devices.
-    \item Introduced AI-assisted development (Claude Code) into the team's workflow, accelerating delivery and improving code review quality.
-    \item Evolved CI/CD pipelines and messaging services to shorten feedback loops and increase deployment reliability.
+    \item Architected the move from a tangled layered MVC codebase to Vertical Slice Architecture (VSA) and Domain-Driven Design (DDD), organizing autonomous modules around business capabilities rather than technical layers.
+    \item Enforced strict Public/Internal namespace boundaries and decoupled cross-module communication through explicit, traceable messages using the Mediator pattern (MediatR).
+    \item Designed multi-tenancy as a first-class cross-cutting concern, built into the domain model from day one.
+    \item Built resilient cloud-to-hardware integrations with Azure IoT Central: remote device commands, asynchronous callbacks, shared-secret authentication, retry/timeout policies, and full audit logging.
+    \item Delivered event-driven messaging services and evolved CI/CD pipelines to shorten feedback loops and stabilize production deployments.
+    \item Introduced AI-assisted engineering workflows with Claude Code, using the localized context of VSA modules to speed up feature delivery and raise code review quality.
+    \item Worked directly with stakeholders in technical discovery, translating business constraints into architectural trade-offs and actionable sprint deliverables.
 \end{itemize}}
 
 \vspace{4pt}
 
-\cventry{Mar 2024 -- Mar 2026}{Full Stack Developer}{Intelia}{Curitiba, PR}{}
+\needspace{5\baselineskip}
+\cventry{Mar 2024 - Mar 2026}{Software Engineer (Full Stack, PHP/Symfony and Vue.js)}{Intelia}{Curitiba, PR}{}
 {\vspace{1pt}
 \small
 \begin{itemize}
-    \item Developed and maintained production web applications with PHP/Symfony, from new features to production system evolution.
-    \item Improved Vue.js interfaces using the company's Design System, increasing UI consistency and reducing rework.
-    \item Implemented unit and automated tests that stabilized agile releases and reduced regressions.
-    \item Optimized MySQL queries and schemas to improve application response times.
+    \item Designed, maintained, and evolved core back-end features and RESTful APIs with PHP and Symfony, focused on clean code and long-term maintainability.
+    \item Optimized high-load MySQL queries, indexing strategies, and database schemas, directly reducing API response latency in production.
+    \item Established automated testing practices (unit and integration suites) in sprint workflows, reducing production regressions and stabilizing release cycles.
+    \item Rebuilt and standardized Vue.js interfaces aligned with the company's Design System, improving UI consistency and reducing front-end rework.
+    \item Collaborated with product managers and designers on usability and system architecture decisions, recognized as key factors in delivery reliability.
 \end{itemize}}
 
 \vspace{4pt}
 
-\cventry{Jun 2022 -- Feb 2024}{Full Stack Developer}{CodeByte}{Curitiba, PR}{}
+\needspace{5\baselineskip}
+\cventry{Jun 2022 - Feb 2024}{Software Engineer (Full Stack, .NET, React and Angular)}{CodeByte}{Curitiba, PR}{}
 {\vspace{1pt}
 \small
 \begin{itemize}
-    \item Built and maintained front-end applications with Angular and React in multi-project environments.
-    \item Sustained and evolved C\#/.NET APIs, including legacy systems, improving stability and documentation.
-    \item Tuned SQL Server and PostgreSQL queries, stored procedures, and schemas to support performance-critical features.
+    \item Evolved and stabilized production C\#/.NET REST APIs for multi-tenant web applications, refactoring legacy endpoints, improving error handling, and documenting architectural flows.
+    \item Tuned critical SQL Server and PostgreSQL queries, including complex joins, stored procedures, and relational schemas, removing database bottlenecks.
+    \item Built responsive front-end modules in React and Angular across concurrent client projects.
+    \item Contributed to cross-team architecture reviews, helping standardize repository structure, coding conventions, and API contracts across engineering squads.
 \end{itemize}}
 
 \vspace{4pt}
 
-\cventry{Feb 2022 -- Jun 2022}{Full Stack Developer}{CEKSoftware}{Curitiba, PR}{}
+\needspace{5\baselineskip}
+\cventry{Feb 2022 - Jun 2022}{Software Engineer (Full Stack)}{CEKSoftware}{Curitiba, PR}{}
 {\vspace{1pt}
 \small
 \begin{itemize}
-    \item Developed Angular front-end interfaces and maintained REST APIs with Node.js and .NET.
-    \item Managed PostgreSQL databases, including schema updates and query optimization.
+    \item Built front-end web interfaces with Angular, TypeScript, Angular Material, and Tailwind CSS.
+    \item Developed and maintained RESTful APIs with Node.js and .NET, integrated with PostgreSQL for schema migrations and query tuning.
 \end{itemize}}
+
+\vspace{4pt}
+
+\needspace{4\baselineskip}
+\cventry{Feb 2017 - Jul 2021}{Customer Operations and Administrative Support}{QuiteJ\'{a}, Guimar\~{a}es e Advogados Associados, BTCC Conex\~{a}o Cliente, Art Papier}{Curitiba, PR}{}
+{\vspace{1pt}
+\small Early career in customer service, administrative support, and reception, building strong communication, organization, and composure under pressure.}
 
 % ============================================================
 %     EDUCATION
@@ -140,13 +150,28 @@
 \section{Education}
 \vspace{1pt}
 
-\cventry{2025 -- 2026}{MBA in Software Architecture}{FIAP}{S\~ao Paulo, SP}{}
-{\small Software engineering, system design, and architectural decision-making.}
+\cventry{Jun 2025 - May 2026}{MBA in Software Architecture}{FIAP}{S\~ao Paulo, SP}{}
+{\small Software architecture, software engineering, and architectural decision-making.}
 
 \vspace{2pt}
 
-\cventry{2018 -- 2022}{Bachelor's in Computer Engineering}{Universidade Positivo}{Curitiba, PR}{}
+\cventry{2018 - 2022}{Bachelor's in Computer Engineering}{Universidade Positivo}{Curitiba, PR}{}
 {\small Technology, electronics, and software engineering fundamentals.}
+
+\vspace{2pt}
+
+\cventry{2014 - 2016}{Technician in Industrial Mechanics}{FIEP - SESI - SENAI - IEL}{Curitiba, PR}{}{}
+
+% ============================================================
+%     COURSES
+% ============================================================
+
+\section{Courses}
+\vspace{1pt}
+\small
+\begin{itemize}
+\item Alura: JavaScript (Browser and Design Patterns), jQuery (Parts 1 and 2), HTML5 and CSS3 (Parts 1 and 2).
+\end{itemize}
 
 % ============================================================
 %     LANGUAGES
@@ -156,7 +181,15 @@
 \vspace{1pt}
 \small
 \begin{itemize}
-\item Portuguese (native), English (professional working proficiency -- technical reading and writing, conversational practice).
+\item Portuguese (native), English (professional working proficiency: strong technical reading and writing, conversational practice).
 \end{itemize}
+
+% ============================================================
+%     REFERENCES
+% ============================================================
+
+\section{References}
+\vspace{1pt}
+\small Available upon request.
 
 \end{document}
