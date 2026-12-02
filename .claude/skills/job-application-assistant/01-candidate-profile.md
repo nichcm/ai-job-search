@@ -1,5 +1,5 @@
 ---
-framework_version: 1.1.2
+framework_version: 1.1.3
 ---
 
 # Candidate Profile
@@ -17,7 +17,7 @@ framework_version: 1.1.2
 - **GitHub:** https://github.com/nichcm
 - **Portfolio:** https://nichcm.github.io/
 - **Status:** Employed (Back-end Software Engineer at BikeFácil; formal title: Desenvolvedor Back-end Pleno)
-- **Constraints:** Based in Curitiba, Paraná, Brazil; open to remote, hybrid, or local opportunities
+- **Constraints:** Based in Curitiba, Paraná, Brazil; current priority is fully remote roles (Brazil and worldwide); hybrid in Curitiba still welcome
 
 ### Languages
 <!-- Every language you can work in professionally, with your honest level. Used by the
@@ -28,13 +28,13 @@ a hard no, not a gap to smooth over. -->
 | Language | Level | Notes |
 |----------|-------|-------|
 | Portuguese | Native | |
-| English | B1/B2 (intermediate) | Good technical reading; reasonable conversation - prefer async/written-first cultures |
+| English | B2 (upper-intermediate) | Good technical reading; reasonable conversation - prefer async/written-first cultures |
 
 ## Education
 
 | Degree | Period | Institution | Key Topics |
 |--------|--------|-------------|------------|
-| MBA in Software Architecture | Jun 2025 - May 2026 | FIAP | Software architecture, software engineering, architectural decision-making |
+| Postgraduate Degree (Pós-graduação) in Software Architecture | Jun 2025 - May 2026 (completed) | FIAP | Software architecture, software engineering, architectural decision-making |
 | Bachelor's in Computer Engineering | 2018 - 2022 | Universidade Positivo | Technology, electronics, software engineering |
 | Industrial Mechanics Technician | 2014 - 2016 | FIEP - SESI - SENAI - IEL | Industrial mechanics, technical operations |
 
@@ -69,7 +69,7 @@ Curitiba, Paraná, Brasil. Formal title: Desenvolvedor Full Stack.
 - Built responsive front-end modules in React and Angular across concurrent client projects.
 - Contributed to cross-team architecture reviews, helping standardize repository structure, coding conventions, and API contracts across engineering squads.
 
-### Software Engineer (Full Stack) - CEKSoftware (Feb 2022 - Jun 2022)
+### Software Engineer (Full Stack, Internship) - CEKSoftware (Feb 2022 - Jun 2022)
 Curitiba, Paraná, Brasil. Formal title: Desenvolvedor Full Stack.
 - Built front-end web interfaces with Angular, TypeScript, Angular Material, and Tailwind CSS.
 - Developed and maintained RESTful APIs with Node.js and .NET, integrated with PostgreSQL for schema migrations and query tuning.
@@ -96,14 +96,15 @@ Pinhais, Paraná, Brasil
 ## Independent Projects
 <!-- Projects outside of employment: freelance, open source, personal -->
 - **Portfolio:** https://nichcm.github.io/ — Personal website showcasing projects and technical background.
+- **Banking API (study project):** deposit, withdraw and transfer API without a relational database. PHP 8.4 + Slim 4, Clean Architecture, APCu in-memory storage with locking for atomic transfers, monetary values as integers, TDD with 85% minimum coverage enforced in CI, Docker + Nginx + PHP-FPM, GitHub Actions. Source: Nicolas's own LinkedIn post (about 6 months before Nov 2026); added by /apply, pending his confirmation.
 
 ## Technical Skills
 
 ### Programming & Frameworks
-<!-- Ranked by professional experience: C#/.NET first (~3 years: CodeByte, CEKSoftware,
+<!-- Ranked by professional experience: C#/.NET first (~4 years: CodeByte, CEKSoftware,
 BikeFácil), PHP/Symfony second (2 years 1 month at Intelia). Present PHP as the second
 main stack in CVs and cover letters, right after .NET. -->
-- **C# / .NET** (advanced, main stack, ~3 years): ASP.NET Core, Web API, MediatR, legacy .NET maintenance
+- **C# / .NET** (advanced, main stack, ~4 years): ASP.NET Core, Web API, MediatR, legacy .NET maintenance, Entity Framework Core and JWT authentication (used professionally; confirmed by Nicolas on 2026-11-23; employer not specified, so do not tie to a company). OpenID Connect/OAuth2 full flows, Swagger/OpenAPI, Moq/Bogus not confirmed.
 - **PHP 8+** (advanced, second main stack, 2+ years in production at Intelia): Symfony, Slim, web application development
 - **JavaScript / TypeScript** (advanced): Node.js, Express, React, Vue.js, Angular (Angular Material), jQuery
 - **HTML5 / CSS3** (intermediate): responsive layouts, Tailwind CSS, design systems
@@ -114,8 +115,10 @@ main stack in CVs and cover letters, right after .NET. -->
 - Vertical Slice Architecture
 - Domain-Driven Design (DDD)
 - Clean Architecture
+- SOLID principles (applied at Intelia and BikeFácil; confirmed by Nicolas on 2026-11-19)
 - Event-Driven Architecture
-- CQRS and the Mediator pattern (MediatR)
+- CQRS and the Mediator pattern (MediatR) (CQRS used in several jobs, including BikeFácil; confirmed by Nicolas on 2026-11-19)
+- Hexagonal Architecture (Ports and Adapters): has hands-on experience and knows how it works (confirmed by Nicolas on 2026-11-19; employer/project not specified, so do not tie it to a company)
 - Multi-tenancy (modeled in the domain)
 - Microservices
 - RESTful API design
@@ -125,19 +128,26 @@ main stack in CVs and cover letters, right after .NET. -->
 
 ### Cloud & Platforms
 - Microsoft Azure (Azure IoT Central, backend integrations)
+- Observability: Azure Monitor (BikeFácil; depth of use not yet detailed), Serilog (structured logging; do not attribute to a specific employer)
+- AWS: has used EC2, S3, SQS and SNS to deploy personal projects (not in professional roles; confirmed by Nicolas on 2026-11-19). Lambda not confirmed.
+- Kubernetes: learned in the FIAP postgraduate program (academic, not production; confirmed 2026-11-19)
 - Docker, Nginx
+- SonarQube: used for code quality analysis at every company he has worked at (confirmed by Nicolas on 2026-11-19)
 - Git, GitHub, GitHub Actions
 
 ### Databases
 - SQL Server
 - PostgreSQL
 - MySQL
+- MongoDB (NoSQL): used at CEKSoftware (internship, 2022; confirmed by Nicolas on 2026-11-19). Redis, DynamoDB, Cassandra not confirmed.
 - Query optimization, indexing strategies, stored procedures
 - In-memory caching, concurrency control (atomic locking in financial flows; LinkedIn summary, role not specified)
 
 ### Tools & AI
 - Claude Code and AI-assisted development workflows
 - Message brokers and event-driven patterns
+- RabbitMQ: used in a personal project (confirmed by Nicolas on 2026-11-19). Kafka not confirmed.
+- Observability: Azure Monitor is the equivalent he has used for Grafana/Datadog/Dynatrace-style monitoring; no direct experience with those tools
 
 ## Certifications
 - JavaScript: Conhecendo o Browser e padrões de projeto (Alura)

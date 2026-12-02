@@ -1,0 +1,13 @@
+Tell me about your most favorite project, why is it your favorite?
+
+=== ENGLISH ===
+
+My favorite project is the one I'm working on at BikeFácil. I led the modernization of a legacy MVP platform into a Modular Monolith in C#/.NET, using Vertical Slice Architecture and Domain-Driven Design. We organized modules by business capability, with clear boundaries between them, explicit communication through MediatR, and multi-tenancy modeled in the domain from day one. I also worked on the integration with Azure IoT Central, handling remote commands, asynchronous callbacks, retries, timeouts and auditing.
+
+It's my favorite because I could take part in the decisions from the beginning, not only write the code. I talked with stakeholders to understand business constraints and turned them into architecture trade-offs. I also used Claude Code with agents and skills to keep code quality high. What I enjoy most is seeing those technical decisions make a real impact on the business.
+
+=== PORTUGUÊS ===
+
+Meu projeto favorito é o que desenvolvo na BikeFácil. Liderei a modernização de uma plataforma legada/MVP para um Monólito Modular em C#/.NET, com Vertical Slice Architecture e DDD. Organizamos os módulos por capacidade de negócio, com fronteiras claras, comunicação explícita via MediatR e multi-tenancy modelado no domínio desde o primeiro dia. Também trabalhei na integração com o Azure IoT Central: comandos remotos, callbacks assíncronos, retry, timeout e auditoria.
+
+É o favorito porque participei das decisões desde o começo, não só do código. Conversei com stakeholders para entender as restrições do negócio e transformá-las em trade-offs de arquitetura. Também usei o Claude Code com agentes e skills para manter a qualidade do código. O que mais gosto é ver essas decisões técnicas gerando impacto real no negócio.

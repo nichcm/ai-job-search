@@ -18,7 +18,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
   | Language | Level |
   |----------|-------|
   | Português | Nativo |
-  | Inglês | Intermediário (B1/B2) - boa leitura técnica, conversação razoável |
+  | Inglês | Intermediário-avançado (B2) - boa leitura técnica, conversação razoável |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
@@ -32,7 +32,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **CV titles:** CVs usam os cargos do LinkedIn (Back-end Software Engineer / Software Engineer (Full Stack)); o cargo formal fica registrado entre parênteses abaixo
 
 ### Education
-- **Pós-graduação em Software Architecture** (2025-2026) - FIAP
+- **Pós-graduação em Software Architecture** (jun/2025 - mai/2026, concluída) - FIAP
   - Topics: arquitetura de software, engenharia de software
 - **Bacharelado em Engenharia de Computação** (2018-2022) - Universidade Positivo
   - Topics: tecnologia e eletrônica
@@ -56,14 +56,14 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
   - Evolução de APIs REST C#/.NET de aplicações multi-tenant, incluindo legados (tratamento de erros, documentação)
   - SQL Server e PostgreSQL: joins complexos, procedures e performance
   - Front-end em React e Angular; revisões de arquitetura entre squads (padrões de repositório, código e contratos de API)
-- **Software Engineer (Full Stack)** (fev/2022 - jun/2022) - **CEKSoftware** (Curitiba) - cargo formal: Desenvolvedor Full Stack
+- **Software Engineer (Full Stack)** (fev/2022 - jun/2022) - **CEKSoftware** (Curitiba) - estágio (LinkedIn: "Internship"); não apresentar como vínculo CLT/pleno
   - Interfaces Angular (TypeScript, Angular Material, Tailwind CSS); APIs RESTful em Node.js e .NET com PostgreSQL
 - **Cargos anteriores (2017-2021):** atendimento ao cliente e administrativo (QuiteJá, Guimarães e Advogados, BTCC, Art Papier) - evidência de comunicação e organização; manter breve em CVs
 
 ### Technical Skills
-- **Experience ranking (por tempo de uso profissional):** 1º C#/.NET (CodeByte, CEKSoftware, BikeFácil, ~3 anos) · 2º PHP/Symfony (Intelia, 2 anos e 1 mês) · depois Node.js, front-end (React, Vue.js, Angular). Em CVs e cartas, PHP aparece como a segunda stack principal, logo após .NET.
+- **Experience ranking (por tempo de uso profissional):** 1º C#/.NET (CodeByte, CEKSoftware, BikeFácil, ~4 anos) · 2º PHP/Symfony (Intelia, 2 anos e 1 mês) · depois Node.js, front-end (React, Vue.js, Angular). Em CVs e cartas, PHP aparece como a segunda stack principal, logo após .NET.
 - **Primary:** C#/.NET (8 e 10), ASP.NET Core, MediatR, PHP 8+/Symfony, TypeScript, React, SQL (MySQL, SQL Server, PostgreSQL)
-- **Secondary:** Node.js/Express, Slim, Vue.js, HTML5/CSS3, Tailwind CSS; Angular (competente, mas NÃO usar como argumento de venda - ver deal-breakers); Azure IoT Central; mensageria orientada a eventos
+- **Secondary:** Node.js/Express, Slim, Vue.js, HTML5/CSS3, Tailwind CSS; Angular (competente, mas NÃO usar como argumento de venda - ver deal-breakers); Azure IoT Central; Azure Monitor (observabilidade, BikeFácil); Serilog (logging estruturado; não vincular a empresa específica); mensageria orientada a eventos
 - **Domain:** arquitetura de software, Monólito Modular, Vertical Slice Architecture, Domain-Driven Design (DDD), Clean Architecture, Event-Driven Architecture, CQRS, multi-tenancy, microsserviços, cache em memória, controle de concorrência (locking atômico em fluxos financeiros), sustentação e evolução de sistemas legados
 - **Software:** Claude Code (desenvolvimento assistido por IA), Docker, Nginx, Git, GitHub Actions, CI/CD, TDD (PHPUnit, xUnit), ambientes ágeis
 
@@ -91,8 +91,9 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - Ver a solução gerar impacto real no negócio
 
 ### Target Sectors
-- Produto/tecnologia no Brasil (Curitiba híbrido ou remoto): scale-ups e empresas de produto
-- Remoto internacional (aceitável; priorizar culturas de trabalho assíncrono/escrito devido ao inglês intermediário)
+- **Foco atual (nov/2026): vagas 100% remotas**, no Brasil e no exterior (remoto internacional); priorizar culturas de trabalho assíncrono/escrito devido ao inglês intermediário
+- Híbrido em Curitiba continua aceito (não descartar)
+- Produto/tecnologia no Brasil: scale-ups e empresas de produto
 
 ### Deal-breakers
 - Presencial ou híbrido fora de Curitiba (não realoca)
